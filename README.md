@@ -99,12 +99,12 @@ All numbers come from [metrics.json](metrics.json).
 | | F1 on text PDF / scanned PDF / image | 1.000 / 0.971 / 0.851 |
 | Retrieval | Recall@1 / @3 / @5 | 0.667 / 0.906 / 0.937 |
 | | MRR | 0.935 |
-| Answers | Correct, by LLM judge | 27 of 28 |
+| Answers | Correct, by LLM judge | 27 of 28 (26 in two repeat runs without the cache) |
 | | Correct refusals | 7 of 7 |
 | | Citations on a labelled source page | 52 of 52 |
 | LLM judge | Agreement with human verdicts | 14 of 14 |
 
-These sets are small and we tuned on the same questions we report, so read the scores as optimistic.
+These sets are small and I tuned on the same questions I report, so read the scores as optimistic.
 [REPORT.md](REPORT.md) covers the limits and the experiments behind the final settings.
 
 **Cost.** Extracting 30 resumes costs about **USD 0.11** at paid prices (limit: USD 2). The full evaluation costs about
@@ -113,7 +113,7 @@ USD 0.16. Both are estimated from recorded token counts; development ran on the 
 ## Reproducibility
 
 - `cache/` stores each model response under a hash of the model, prompt and input, so repeated runs give the same
-  numbers. We compared Windows and Docker (offline, no key): metrics and answers were identical.
+  numbers. I compared Windows and Docker (offline, no key): metrics and answers were identical.
 - To call the model again instead, point the cache at an empty folder: set `CACHE_DIR=cache_new`. Wording, and possibly
   scores, can then differ slightly.
 - If a response is not cached and no key is set, the run stops with an error.
@@ -131,7 +131,7 @@ USD 0.16. Both are estimated from recorded token counts; development ran on the 
 | `labels/LABELING_GUIDE.md` | Labelling rules |
 | `job_description.md` | The fictional job used in "best fit" questions |
 | `experiments/` | Metrics, answers and per-item details of each experiment |
-| `scripts/` | Helpers for making data, checking labels and comparing runs |
+| `scripts/` | Helpers for making data, checking labels, comparing runs and repeating the questions without the cache |
 
 Compare two experiments with:
 
