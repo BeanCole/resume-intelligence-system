@@ -1,0 +1,247 @@
+{
+  "config": {
+    "model": "gemini-3.5-flash-lite",
+    "embed_model": "BAAI/bge-small-en-v1.5",
+    "scan_text_source": "vision",
+    "chunking": "section",
+    "retrieval": "hybrid",
+    "top_k": 8,
+    "per_candidate_k": 3,
+    "citation_fix": "nearest_line"
+  },
+  "dataset": {
+    "n_resumes": 24,
+    "by_file_type": {
+      "image": 7,
+      "scanned_pdf": 9,
+      "text_pdf": 8
+    },
+    "n_ie_labeled": 13,
+    "n_questions": 35
+  },
+  "information_extraction": {
+    "n_resumes": 13,
+    "missing_predictions": [],
+    "per_field": {
+      "name": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 13,
+        "fp": 0,
+        "fn": 0
+      },
+      "email": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 10,
+        "fp": 0,
+        "fn": 0
+      },
+      "phone": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 12,
+        "fp": 0,
+        "fn": 0
+      },
+      "education": {
+        "precision": 0.9333,
+        "recall": 0.9333,
+        "f1": 0.9333,
+        "tp": 14,
+        "fp": 1,
+        "fn": 1
+      },
+      "experience": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 28,
+        "fp": 0,
+        "fn": 0
+      },
+      "skills": {
+        "precision": 0.9799,
+        "recall": 0.9182,
+        "f1": 0.9481,
+        "tp": 146,
+        "fp": 3,
+        "fn": 13
+      },
+      "projects": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "certifications": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 14,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "micro": {
+      "precision": 0.9839,
+      "recall": 0.9459,
+      "f1": 0.9646,
+      "tp": 245,
+      "fp": 4,
+      "fn": 14
+    },
+    "macro_f1": 0.9852,
+    "skills_lenient": {
+      "precision": 1.0,
+      "recall": 0.9371,
+      "f1": 0.9675,
+      "tp": 149,
+      "fp": 0,
+      "fn": 10
+    },
+    "by_file_type": {
+      "image": {
+        "precision": 0.9091,
+        "recall": 0.8,
+        "f1": 0.8511,
+        "tp": 40,
+        "fp": 4,
+        "fn": 10
+      },
+      "scanned_pdf": {
+        "precision": 1.0,
+        "recall": 0.9429,
+        "f1": 0.9706,
+        "tp": 66,
+        "fp": 0,
+        "fn": 4
+      },
+      "text_pdf": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 139,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "date_accuracy_of_matched_items": {
+      "education": 1.0,
+      "experience": 1.0
+    }
+  },
+  "retrieval": {
+    "n_questions": 28,
+    "recall@1": 0.6667,
+    "recall@3": 0.906,
+    "recall@5": 0.9369,
+    "recall@10": 0.9631,
+    "mrr": 0.9345,
+    "context_recall": 1.0,
+    "evidence_recall": 0.8798,
+    "evidence_split_by_chunking": []
+  },
+  "qa": {
+    "n_questions": 35,
+    "n_answerable": 28,
+    "n_unanswerable": 7,
+    "answer_correctness": 0.9286,
+    "answer_token_f1": 0.5084,
+    "citation_precision": 1.0,
+    "citation_hit_rate": 0.963,
+    "quote_validity": 1.0,
+    "raw_citation_validity": 0.8723,
+    "citation_outcomes": {
+      "dropped": 2,
+      "kept": 42,
+      "substituted": 3
+    },
+    "cited_answer_rate": 0.963,
+    "correct_refusal_rate": 1.0,
+    "false_refusal_rate": 0.0357,
+    "accuracy_by_question_type": {
+      "comparison": {
+        "correct": 3,
+        "total": 4,
+        "rate": 0.75
+      },
+      "multi": {
+        "correct": 9,
+        "total": 10,
+        "rate": 0.9
+      },
+      "single": {
+        "correct": 14,
+        "total": 14,
+        "rate": 1.0
+      },
+      "unanswerable": {
+        "correct": 7,
+        "total": 7,
+        "rate": 1.0
+      }
+    }
+  },
+  "judge_validation": {
+    "n_items": 14,
+    "agreement": 1.0,
+    "cohen_kappa": 1.0,
+    "judge_correct_human_incorrect": 0,
+    "judge_incorrect_human_correct": 0,
+    "disagreements": []
+  },
+  "cost_latency": {
+    "llm": {
+      "model": "gemini-3.5-flash-lite",
+      "calls": 116,
+      "cache_hits": 116,
+      "input_tokens": 243391,
+      "output_tokens": 34593,
+      "estimated_paid_cost_usd": 0.1595,
+      "api_latency_s_total": 595.23,
+      "by_tag": {
+        "transcribe": {
+          "calls": 16,
+          "input_tokens": 19039,
+          "output_tokens": 9763,
+          "latency_s": 264.318
+        },
+        "extract": {
+          "calls": 24,
+          "input_tokens": 27837,
+          "output_tokens": 19034,
+          "latency_s": 140.589
+        },
+        "qa": {
+          "calls": 35,
+          "input_tokens": 187690,
+          "output_tokens": 4267,
+          "latency_s": 74.848
+        },
+        "judge": {
+          "calls": 41,
+          "input_tokens": 8825,
+          "output_tokens": 1529,
+          "latency_s": 115.471
+        }
+      }
+    },
+    "extract_llm_tokens_per_resume": {
+      "input": 1953,
+      "output": 1200
+    },
+    "estimated_paid_cost_usd_per_30_resumes_extract": 0.1076,
+    "wall_clock_s_this_run": {
+      "extract_s": 34.9,
+      "index_s": 16.63,
+      "ask_s": 6.92
+    },
+    "note": "Token counts and API latency come from the original (uncached) calls stored in cache/. Cost is estimated with PRICE_INPUT_PER_M / PRICE_OUTPUT_PER_M; on the free tier it is 0."
+  }
+}
