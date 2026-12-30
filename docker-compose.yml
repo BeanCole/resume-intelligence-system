@@ -1,0 +1,10 @@
+# docker compose run --rm app extract --input data/resumes --output outputs/extracted
+services:
+  app:
+    build: .
+    image: resume-intelligence
+    env_file:
+      - path: .env          # GEMINI_API_KEY; not needed when every response is already in cache/
+        required: false
+    volumes:
+      - .:/app              # results are written to this folder
