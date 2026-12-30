@@ -1,0 +1,76 @@
+{
+  "config": {
+    "model": "gemini-3.5-flash-lite",
+    "embed_model": "BAAI/bge-small-en-v1.5",
+    "scan_text_source": "vision",
+    "chunking": "section",
+    "retrieval": "hybrid",
+    "top_k": 8,
+    "per_candidate_k": 100,
+    "citation_fix": "relocate"
+  },
+  "qa": {
+    "n_questions": 35,
+    "n_answerable": 28,
+    "n_unanswerable": 7,
+    "answer_correctness": 0.9286,
+    "answer_token_f1": 0.519,
+    "citation_precision": 0.9815,
+    "citation_hit_rate": 1.0,
+    "quote_validity": 1.0,
+    "raw_citation_validity": 0.9259,
+    "citation_outcomes": {
+      "kept": 51,
+      "relocated": 3
+    },
+    "cited_answer_rate": 1.0,
+    "correct_refusal_rate": 1.0,
+    "false_refusal_rate": 0.0,
+    "accuracy_by_question_type": {
+      "comparison": {
+        "correct": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "multi": {
+        "correct": 8,
+        "total": 10,
+        "rate": 0.8
+      },
+      "single": {
+        "correct": 14,
+        "total": 14,
+        "rate": 1.0
+      },
+      "unanswerable": {
+        "correct": 7,
+        "total": 7,
+        "rate": 1.0
+      }
+    }
+  },
+  "llm": {
+    "model": "gemini-3.5-flash-lite",
+    "calls": 63,
+    "cache_hits": 0,
+    "input_tokens": 196592,
+    "output_tokens": 5683,
+    "estimated_paid_cost_usd": 0.0732,
+    "api_latency_s_total": 289.85,
+    "by_tag": {
+      "qa": {
+        "calls": 35,
+        "input_tokens": 190651,
+        "output_tokens": 4695,
+        "latency_s": 175.424
+      },
+      "judge": {
+        "calls": 28,
+        "input_tokens": 5941,
+        "output_tokens": 988,
+        "latency_s": 114.422
+      }
+    }
+  },
+  "failed_calls": []
+}
