@@ -1,0 +1,1 @@
+{"text": "{\n  \"verdict\": \"correct\",\n  \"reason\": \"The system answer correctly identifies the previous employer as Deloitte Vietnam and the role as Audit Associate.\"\n}", "usage": {"input": 194, "output": 36}, "latency_s": 6.709, "model": "gemini-3.5-flash-lite"}

@@ -1,0 +1,1 @@
+{"text": "{\n  \"verdict\": \"correct\",\n  \"reason\": \"The system answer correctly identifies all three candidates based in Hanoi as specified in the reference answer.\"\n}", "usage": {"input": 179, "output": 36}, "latency_s": 4.534, "model": "gemini-3.5-flash-lite"}

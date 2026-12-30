@@ -1,0 +1,1 @@
+{"text": "{\"verdict\": \"correct\", \"reason\": \"The system answer correctly identifies the employment period from September 2014 to November 2017, which matches the reference answer's duration and dates.\"}", "usage": {"input": 198, "output": 46}, "latency_s": 0.854, "model": "gemini-3.5-flash-lite"}

@@ -1,0 +1,1 @@
+{"text": "{\n  \"verdict\": \"correct\",\n  \"reason\": \"The system answer correctly identifies Daniel Le as the best fit and captures his relevant experience, skills, and background matching the reference.\"\n}", "usage": {"input": 418, "output": 43}, "latency_s": 0.807, "model": "gemini-3.5-flash-lite"}

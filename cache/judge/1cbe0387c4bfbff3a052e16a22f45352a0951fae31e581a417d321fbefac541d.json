@@ -1,0 +1,1 @@
+{"text": "{\"verdict\": \"correct\", \"reason\": \"The system correctly identified Vernice Gibson and included both percentage cuts accurately.\"}", "usage": {"input": 210, "output": 26}, "latency_s": 0.885, "model": "gemini-3.5-flash-lite"}

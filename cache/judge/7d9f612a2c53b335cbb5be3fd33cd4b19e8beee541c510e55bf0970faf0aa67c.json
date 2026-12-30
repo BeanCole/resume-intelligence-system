@@ -1,0 +1,1 @@
+{"text": "{\"verdict\": \"correct\", \"reason\": \"The system answer correctly identifies Cornell University in Ithaca, New York and the dates from September 2017 to September 2018 as requested by the reference.\"}", "usage": {"input": 211, "output": 47}, "latency_s": 0.983, "model": "gemini-3.5-flash-lite"}

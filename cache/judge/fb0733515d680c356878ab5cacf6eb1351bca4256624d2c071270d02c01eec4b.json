@@ -1,0 +1,1 @@
+{"text": "{\"verdict\": \"correct\", \"reason\": \"The system answer correctly identifies both the degree and the university matching the reference answer.\"}", "usage": {"input": 189, "output": 28}, "latency_s": 0.942, "model": "gemini-3.5-flash-lite"}

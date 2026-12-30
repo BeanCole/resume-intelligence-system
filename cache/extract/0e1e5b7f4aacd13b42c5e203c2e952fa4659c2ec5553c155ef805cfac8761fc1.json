@@ -1,0 +1,1 @@
+{"text": "{\"name\": null, \"email\": null, \"phone\": null, \"location\": null, \"links\": [], \"summary\": null, \"education\": [], \"experience\": [], \"skills\": [], \"projects\": [], \"certifications\": []}", "usage": {"input": 489, "output": 51}, "latency_s": 2.129, "model": "gemini-3.5-flash-lite"}

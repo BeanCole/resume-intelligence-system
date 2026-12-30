@@ -1,0 +1,1 @@
+{"text": "{\n  \"answerable\": false,\n  \"answer\": \"I could not find this information in the provided resumes.\",\n  \"citations\": []\n}", "usage": {"input": 1196, "output": 34}, "latency_s": 0.899, "model": "gemini-3.5-flash-lite"}

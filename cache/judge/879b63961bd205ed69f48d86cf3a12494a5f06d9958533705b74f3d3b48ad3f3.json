@@ -1,0 +1,1 @@
+{"text": "{\"verdict\": \"incorrect\", \"reason\": \"The system answer states that Sarah Nguyen's resume has no information about query time reductions, missing the 35% reduction key fact present in the reference.\"}", "usage": {"input": 216, "output": 44}, "latency_s": 1.398, "model": "gemini-3.5-flash-lite"}

@@ -1,0 +1,1 @@
+{"text": "{\"verdict\": \"correct\", \"reason\": \"The system answer correctly identifies all three individuals holding postgraduate degrees as stated in the reference answer.\"}", "usage": {"input": 208, "output": 30}, "latency_s": 1.24, "model": "gemini-3.5-flash-lite"}

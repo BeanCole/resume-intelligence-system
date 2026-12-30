@@ -1,0 +1,1 @@
+{"text": "{\"verdict\": \"correct\", \"reason\": \"The system answer correctly states that Brandon Davies raised UX scores by 38% at Expedia Group, matching the reference answer.\"}", "usage": {"input": 171, "output": 37}, "latency_s": 0.755, "model": "gemini-3.5-flash-lite"}

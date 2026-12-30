@@ -1,0 +1,1 @@
+{"text": "{\"verdict\": \"correct\", \"reason\": \"The system correctly identified all candidates who know Kubernetes according to the reference answer.\"}", "usage": {"input": 179, "output": 27}, "latency_s": 1.065, "model": "gemini-3.5-flash-lite"}

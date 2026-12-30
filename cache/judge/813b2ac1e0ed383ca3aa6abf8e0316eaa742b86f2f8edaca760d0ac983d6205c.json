@@ -1,0 +1,1 @@
+{"text": "{\"verdict\": \"correct\", \"reason\": \"The system answer correctly identifies the school and GPA from the reference, omitting only the degree and dates which are not strictly required for a correct verdict.\"}", "usage": {"input": 206, "output": 41}, "latency_s": 1.024, "model": "gemini-3.5-flash-lite"}

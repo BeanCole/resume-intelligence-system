@@ -1,0 +1,1 @@
+{"text": "{\"verdict\": \"correct\", \"reason\": \"The system answer correctly states that Linh Do has passed the JLPT N3 level, matching the reference answer.\"}", "usage": {"input": 172, "output": 34}, "latency_s": 1.055, "model": "gemini-3.5-flash-lite"}

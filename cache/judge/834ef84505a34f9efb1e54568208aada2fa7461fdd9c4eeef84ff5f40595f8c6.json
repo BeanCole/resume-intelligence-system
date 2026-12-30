@@ -1,0 +1,1 @@
+{"text": "{\n  \"verdict\": \"correct\",\n  \"reason\": \"The system answer successfully identifies all the certifications held by Daniel Le as stated in the reference answer.\"\n}", "usage": {"input": 198, "output": 37}, "latency_s": 0.538, "model": "gemini-3.5-flash-lite"}

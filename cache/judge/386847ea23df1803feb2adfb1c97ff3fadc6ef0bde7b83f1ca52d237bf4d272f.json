@@ -1,0 +1,1 @@
+{"text": "{\n  \"verdict\": \"correct\",\n  \"reason\": \"The system answer correctly identifies Minh Tran's IELTS score as 7.0, matching the reference answer.\"\n}", "usage": {"input": 165, "output": 40}, "latency_s": 7.677, "model": "gemini-3.5-flash-lite"}

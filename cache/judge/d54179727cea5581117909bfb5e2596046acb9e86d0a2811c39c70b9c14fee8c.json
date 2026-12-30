@@ -1,0 +1,1 @@
+{"text": "{\n  \"verdict\": \"correct\",\n  \"reason\": \"The system answer correctly identifies all three candidates (Warren Taylor, Emily Saavedra, and Trisha Stamm) specified in the reference answer.\"\n}", "usage": {"input": 185, "output": 46}, "latency_s": 0.817, "model": "gemini-3.5-flash-lite"}

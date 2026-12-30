@@ -1,0 +1,1 @@
+{"text": "{\n  \"answerable\": true,\n  \"answer\": \"Linh Do has passed the JLPT N3 level.\",\n  \"citations\": [\n    {\n      \"chunk_id\": \"t07_linh_do:p1:c5\",\n      \"quote\": \"JLPT N3 – Japan Foundation (Dec 2020)\"\n    }\n  ]\n}", "usage": {"input": 779, "output": 88}, "latency_s": 0.872, "model": "gemini-3.5-flash-lite"}

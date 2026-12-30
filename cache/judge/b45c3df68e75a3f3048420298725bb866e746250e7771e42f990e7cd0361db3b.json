@@ -1,0 +1,1 @@
+{"text": "{\n  \"verdict\": \"incorrect\",\n  \"reason\": \"The system answer is missing Taylor Foster, who was included in the reference answer.\"\n}", "usage": {"input": 213, "output": 34}, "latency_s": 10.527, "model": "gemini-3.5-flash-lite"}

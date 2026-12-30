@@ -1,0 +1,1 @@
+{"text": "{\"verdict\": \"correct\", \"reason\": \"The system answer correctly identifies both Minh Tran and Daniel Le as candidates with experience in Docker, matching the reference answer.\"}", "usage": {"input": 181, "output": 35}, "latency_s": 0.743, "model": "gemini-3.5-flash-lite"}

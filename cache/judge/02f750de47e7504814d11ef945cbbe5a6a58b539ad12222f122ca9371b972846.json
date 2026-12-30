@@ -1,0 +1,1 @@
+{"text": "{\"verdict\": \"correct\", \"reason\": \"The system answer includes all the key facts from the reference answer regarding Sarah Nguyen's certification, issuing organization, and date.\"}", "usage": {"input": 193, "output": 37}, "latency_s": 7.156, "model": "gemini-3.5-flash-lite"}

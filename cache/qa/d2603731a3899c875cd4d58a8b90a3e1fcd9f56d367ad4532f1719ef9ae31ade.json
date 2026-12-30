@@ -1,0 +1,1 @@
+{"text": "{\n  \"answerable\": true,\n  \"answer\": \"Linh Do's email address is linh.do.qa@example.com.\",\n  \"citations\": [\n    {\n      \"chunk_id\": \"t07_linh_do:p1:c0\",\n      \"quote\": \"linh.do.qa@example.com\"\n    }\n  ]\n}", "usage": {"input": 771, "output": 90}, "latency_s": 4.444, "model": "gemini-3.5-flash-lite"}

@@ -1,0 +1,1 @@
+{"text": "{\"verdict\": \"correct\", \"reason\": \"The system answer correctly identifies Thu Ha Bui's job in 2017 as an Audit Associate at Deloitte Vietnam, matching the reference answer.\"}", "usage": {"input": 193, "output": 42}, "latency_s": 6.847, "model": "gemini-3.5-flash-lite"}

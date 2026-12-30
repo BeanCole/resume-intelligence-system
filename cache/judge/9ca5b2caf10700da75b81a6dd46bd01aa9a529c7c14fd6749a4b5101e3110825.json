@@ -1,0 +1,1 @@
+{"text": "{\"verdict\": \"correct\", \"reason\": \"The system answer correctly identifies both candidates who integrated an LLM API at work with non-AI job titles.\"}", "usage": {"input": 251, "output": 34}, "latency_s": 0.705, "model": "gemini-3.5-flash-lite"}

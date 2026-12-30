@@ -1,0 +1,1 @@
+{"text": "{\n  \"verdict\": \"correct\",\n  \"reason\": \"The system answer correctly identifies Sarah Nguyen as having more professional experience and includes the correct start dates for both individuals as stated in the reference.\"\n}", "usage": {"input": 221, "output": 45}, "latency_s": 4.012, "model": "gemini-3.5-flash-lite"}
