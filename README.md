@@ -119,11 +119,20 @@ USD 0.16. Both are estimated from recorded token counts; development ran on the 
 - If a response is not cached and no key is set, the run stops with an error.
 - Free-tier limits can make uncached runs slow. Failed calls are retried with increasing waits.
 
+## Data sources
+
+- **8 text PDFs** (`t01`–`t08`) are generated from invented personas in `data/synthetic/`.
+- **16 scans and images** come from [Resume Dataset PDF](https://www.kaggle.com/datasets/hadikp/resume-data-pdf) by Hadi K P on Kaggle (MIT licence). 7 of them
+  were converted to PNG and renamed. The dataset page says they were converted from another
+  public set of resume images, but not whether the people are real. I looked through all 16 and
+  they appear to be sample resumes with invented people: resume-builder layouts and watermarks, `example.com` addresses,
+  placeholder employers ("Employer A", "ABC Company") and phone numbers that cannot exist.
+
 ## Files
 
 | Path | Content |
 |---|---|
-| `data/resumes/` | The 24 resumes. All people are fictional. |
+| `data/resumes/` | The 24 resumes, see [Data sources](#data-sources) |
 | `data/synthetic/` | Personas and templates behind the 8 text PDFs |
 | `labels/ie_gold.json` | Extraction labels, 13 resumes |
 | `labels/qa_gold.jsonl` | 35 questions with reference answers and sources |

@@ -28,7 +28,8 @@ the reported 27 is the best of three runs.
 
 ## 3. Evaluation
 
-**Data.** 24 fictional resumes: 8 text PDFs generated from personas and 16 scans or images made from resume templates.
+**Data.** 24 resumes: 8 text PDFs generated from invented personas, and 16 scans or images from a public
+[Kaggle dataset](https://www.kaggle.com/datasets/hadikp/resume-data-pdf) (MIT licence).
 Extraction labels cover the 8 generated resumes and 5 scans/images. The 35 questions are 14 single-candidate, 10
 multi-candidate, 4 comparison and 7 unanswerable. I added the last 10 after the first version scored 25 of 25, which
 was too easy to reveal anything.
