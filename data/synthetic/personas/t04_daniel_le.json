@@ -1,0 +1,87 @@
+{
+  "resume_id": "t04_daniel_le",
+  "template": "one_column",
+  "headline": "Machine Learning Engineer",
+  "name": "Daniel Le",
+  "email": "daniel.le.ml@example.com",
+  "phone": "+84 935 112 233",
+  "location": "Ho Chi Minh City, Vietnam",
+  "links": ["github.com/daniel-le-demo", "huggingface.co/daniel-le-demo"],
+  "summary": "Machine learning engineer with 4 years of experience in computer vision and large language models. Led the design of an LLM document-understanding pipeline that processes 50,000 invoices per month. Strong in evaluation: I build test sets and metrics before optimizing models.",
+  "education": [
+    {
+      "institution": "National University of Singapore",
+      "degree": "Master of Computing",
+      "field_of_study": "Artificial Intelligence",
+      "start_date": "2019-08",
+      "end_date": "2020-12",
+      "gpa": null
+    },
+    {
+      "institution": "Ho Chi Minh City University of Technology",
+      "degree": "Bachelor of Engineering",
+      "field_of_study": "Computer Engineering",
+      "start_date": "2014-09",
+      "end_date": "2019-06",
+      "gpa": "8.1/10"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Nexa Fintech",
+      "title": "Senior Machine Learning Engineer",
+      "location": "Ho Chi Minh City",
+      "start_date": "2023-02",
+      "end_date": "Present",
+      "highlights": [
+        "Led a team of 3 engineers building an LLM-based invoice extraction pipeline (OCR + GPT-4o + validation rules) that processes 50,000 invoices per month with 96% field accuracy.",
+        "Designed the evaluation framework: 1,200 labeled documents, field-level F1 and cost-per-document tracking in CI.",
+        "Reduced inference cost by 40% by routing easy documents to a fine-tuned small model.",
+        "Introduced hybrid retrieval (BM25 + embeddings) with a cross-encoder reranker for the internal policy chatbot."
+      ]
+    },
+    {
+      "company": "VisionLab Vietnam",
+      "title": "Computer Vision Engineer",
+      "location": "Ho Chi Minh City",
+      "start_date": "2021-01",
+      "end_date": "2023-01",
+      "highlights": [
+        "Trained YOLOv5 and Detectron2 models for retail shelf monitoring deployed in 300 stores.",
+        "Built a data labeling workflow in Label Studio and managed a team of 6 annotators.",
+        "Optimized models with ONNX Runtime and TensorRT to run at 25 FPS on edge devices."
+      ]
+    },
+    {
+      "company": "National University of Singapore",
+      "title": "Research Assistant",
+      "location": "Singapore",
+      "start_date": "2020-03",
+      "end_date": "2020-12",
+      "highlights": [
+        "Researched weakly supervised object detection; co-authored one workshop paper."
+      ]
+    }
+  ],
+  "skills": ["Python", "PyTorch", "Hugging Face Transformers", "LangChain", "OpenAI API", "OCR", "YOLO", "Detectron2", "ONNX Runtime", "TensorRT", "Elasticsearch", "Docker", "Kubernetes", "MLflow", "GCP"],
+  "projects": [
+    {
+      "name": "Resume Parser Benchmark",
+      "description": "Open-source benchmark comparing rule-based, OCR and LLM approaches for resume parsing on 500 synthetic resumes.",
+      "technologies": ["Python", "Tesseract", "Gemini API"],
+      "start_date": "2024-05",
+      "end_date": "2024-08"
+    },
+    {
+      "name": "Traffic Sign Detector",
+      "description": "Real-time Vietnamese traffic sign detector trained on 20,000 annotated images.",
+      "technologies": ["YOLOv8", "OpenCV"],
+      "start_date": "2021-06",
+      "end_date": "2021-09"
+    }
+  ],
+  "certifications": [
+    {"name": "Google Cloud Professional Machine Learning Engineer", "issuer": "Google Cloud", "date": "2023-06"},
+    {"name": "Deep Learning Specialization", "issuer": "DeepLearning.AI", "date": "2020-02"}
+  ]
+}

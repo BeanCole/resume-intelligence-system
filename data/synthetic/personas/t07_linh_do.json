@@ -1,0 +1,52 @@
+{
+  "resume_id": "t07_linh_do",
+  "template": "one_column",
+  "headline": "QA Automation Engineer",
+  "name": "Linh Do",
+  "email": "linh.do.qa@example.com",
+  "phone": null,
+  "location": "Hue, Vietnam",
+  "links": [],
+  "summary": "QA automation engineer with 5 years of experience testing web and mobile banking applications. Built automation suites that run on every pull request.",
+  "education": [
+    {
+      "institution": "Hue University of Sciences",
+      "degree": "Bachelor of Science",
+      "field_of_study": "Information Technology",
+      "start_date": "2014-09",
+      "end_date": "2018-06",
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "company": "Lacviet Bank Digital",
+      "title": "Senior QA Automation Engineer",
+      "location": "Hue",
+      "start_date": "2021-05",
+      "end_date": "Present",
+      "highlights": [
+        "Built an end-to-end test suite with Cypress and Playwright covering 450 user flows.",
+        "Integrated tests into GitLab CI, cutting regression testing time from 3 days to 4 hours.",
+        "Mentored 4 junior testers."
+      ]
+    },
+    {
+      "company": "Hue Software Outsourcing",
+      "title": "QA Engineer",
+      "location": "Hue",
+      "start_date": "2018-07",
+      "end_date": "2021-04",
+      "highlights": [
+        "Wrote and executed manual test cases for Japanese clients.",
+        "Automated API tests with Postman and Newman."
+      ]
+    }
+  ],
+  "skills": ["Cypress", "Playwright", "Selenium", "Postman", "JavaScript", "Python", "GitLab CI", "JIRA"],
+  "projects": [],
+  "certifications": [
+    {"name": "ISTQB Certified Tester Foundation Level", "issuer": "ISTQB", "date": "2019-04"},
+    {"name": "JLPT N3", "issuer": "Japan Foundation", "date": "2020-12"}
+  ]
+}

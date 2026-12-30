@@ -1,0 +1,56 @@
+{
+  "resume_id": "t06_kevin_hoang",
+  "template": "sidebar_color",
+  "headline": "Frontend Developer",
+  "name": "Kevin Hoang",
+  "email": "kevin.hoang.fe@example.com",
+  "phone": "+84 386 220 119",
+  "location": "Hanoi, Vietnam",
+  "links": ["kevinhoang-dev.example.com", "github.com/kevin-hoang-demo"],
+  "summary": "Frontend developer with 3 years of experience building responsive web apps in React and TypeScript. I care about accessibility and performance budgets.",
+  "education": [
+    {
+      "institution": "Posts and Telecommunications Institute of Technology",
+      "degree": "Bachelor of Engineering",
+      "field_of_study": "Software Engineering",
+      "start_date": "2017-09",
+      "end_date": "2021-06",
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "company": "Pixelcraft Studio",
+      "title": "Frontend Developer",
+      "location": "Hanoi",
+      "start_date": "2022-01",
+      "end_date": "Present",
+      "highlights": [
+        "Rebuilt the customer portal in React 18 and TypeScript, improving Lighthouse performance score from 52 to 91.",
+        "Created a shared design-system library with Storybook used by 4 product teams.",
+        "Added an AI writing assistant to the CMS editor by calling a hosted LLM API."
+      ]
+    },
+    {
+      "company": "Pixelcraft Studio",
+      "title": "Frontend Intern",
+      "location": "Hanoi",
+      "start_date": "2021-06",
+      "end_date": "2021-12",
+      "highlights": [
+        "Implemented landing pages from Figma designs with HTML, SCSS and Vue.js."
+      ]
+    }
+  ],
+  "skills": ["React", "TypeScript", "JavaScript", "Next.js", "Vue.js", "Tailwind CSS", "Storybook", "Jest", "Figma"],
+  "projects": [
+    {
+      "name": "Hanoi Food Map",
+      "description": "Progressive web app listing 800 street-food stalls with offline support.",
+      "technologies": ["Next.js", "Mapbox"],
+      "start_date": "2023-04",
+      "end_date": "2023-07"
+    }
+  ],
+  "certifications": []
+}

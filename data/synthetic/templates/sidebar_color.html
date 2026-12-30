@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ p.name }} - Resume</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
+  body { font-family: "Segoe UI", Calibri, sans-serif; font-size: 9.5pt; color: #333; margin: 0; line-height: 1.38; }
+  .page { display: flex; min-height: 297mm; }
+  .side { width: 34%; background: #2d3e50; color: #e9eef3; padding: 18mm 8mm 10mm 10mm; }
+  .main { width: 66%; padding: 18mm 12mm 10mm 10mm; }
+  .side h1 { font-size: 21pt; line-height: 1.1; margin: 0 0 4px; color: #fff; text-transform: uppercase; letter-spacing: 0.5px; }
+  .side .headline { color: #f2b84b; font-size: 11pt; margin-bottom: 14px; }
+  .side h2 { font-size: 10.5pt; color: #f2b84b; text-transform: uppercase; letter-spacing: 1px; margin: 16px 0 6px;
+             border-bottom: 1px solid #58708a; padding-bottom: 3px; }
+  .ci { margin-bottom: 5px; word-break: break-all; }
+  .ci .ico { display: inline-block; width: 16px; color: #f2b84b; }
+  .tag { display: inline-block; background: #3f5670; border-radius: 3px; padding: 2px 6px; margin: 0 3px 4px 0; font-size: 8.5pt; }
+  .main h2 { font-size: 12pt; color: #2d3e50; margin: 0 0 6px; padding-bottom: 3px; border-bottom: 2px solid #f2b84b; }
+  .main section { margin-bottom: 12px; }
+  .job { position: relative; padding-left: 14px; margin-bottom: 8px; border-left: 2px solid #d7dde3; }
+  .job::before { content: ""; position: absolute; left: -6px; top: 3px; width: 10px; height: 10px; border-radius: 50%; background: #f2b84b; }
+  .jt { font-weight: 700; color: #2d3e50; font-size: 10.5pt; }
+  .jm { color: #777; font-size: 8.8pt; }
+  ul { margin: 3px 0 0; padding-left: 15px; }
+</style>
+</head>
+<body>
+<div class="page">
+  <aside class="side">
+    <h1>{{ p.name }}</h1>
+    <div class="headline">{{ p.headline }}</div>
+
+    <h2>Contact</h2>
+    {% if p.email %}<div class="ci"><span class="ico">✉</span>{{ p.email }}</div>{% endif %}
+    {% if p.phone %}<div class="ci"><span class="ico">☎</span>{{ p.phone }}</div>{% endif %}
+    {% if p.location %}<div class="ci"><span class="ico">⌂</span>{{ p.location }}</div>{% endif %}
+    {% for l in p.links %}<div class="ci"><span class="ico">↗</span>{{ l }}</div>{% endfor %}
+
+    {% if p.skills %}
+    <h2>Expertise</h2>
+    <div>{% for s in p.skills %}<span class="tag">{{ s }}</span>{% endfor %}</div>
+    {% endif %}
+
+    {% if p.certifications %}
+    <h2>Awards &amp; Certificates</h2>
+    {% for c in p.certifications %}
+    <div class="ci"><b>{{ c.name }}</b>{% if c.issuer %}<br>{{ c.issuer }}{% endif %}{% if c.date %} · {{ c.date | dm }}{% endif %}</div>
+    {% endfor %}
+    {% endif %}
+  </aside>
+
+  <main class="main">
+    {% if p.summary %}
+    <section><h2>Profile</h2><div>{{ p.summary }}</div></section>
+    {% endif %}
+
+    {% if p.experience %}
+    <section><h2>Career History</h2>
+    {% for e in p.experience %}
+      <div class="job">
+        <div class="jt">{{ e.title }} @ {{ e.company }}</div>
+        <div class="jm">{{ e.start_date | dm }} - {{ e.end_date | dm }}{% if e.location %} | {{ e.location }}{% endif %}</div>
+        <ul>{% for h in e.highlights %}<li>{{ h }}</li>{% endfor %}</ul>
+      </div>
+    {% endfor %}
+    </section>
+    {% endif %}
+
+    {% if p.education %}
+    <section><h2>Education</h2>
+    {% for e in p.education %}
+      <div class="job">
+        <div class="jt">{{ e.institution }}</div>
+        <div class="jm">{{ e.start_date | dm }} - {{ e.end_date | dm }}</div>
+        <div>{{ e.degree }}{% if e.field_of_study %}, {{ e.field_of_study }}{% endif %}{% if e.gpa %} (GPA {{ e.gpa }}){% endif %}</div>
+      </div>
+    {% endfor %}
+    </section>
+    {% endif %}
+
+    {% if p.projects %}
+    <section><h2>Selected Campaigns &amp; Projects</h2>
+    {% for pr in p.projects %}
+      <div class="job">
+        <div class="jt">{{ pr.name }}</div>
+        {% if pr.start_date %}<div class="jm">{{ pr.start_date | dm }} - {{ pr.end_date | dm }}</div>{% endif %}
+        <div>{{ pr.description }}{% if pr.technologies %} Tools: {{ pr.technologies | join(", ") }}.{% endif %}</div>
+      </div>
+    {% endfor %}
+    </section>
+    {% endif %}
+  </main>
+</div>
+</body>
+</html>

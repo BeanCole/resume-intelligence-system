@@ -1,0 +1,51 @@
+{
+  "resume_id": "t08_thu_ha_bui",
+  "template": "two_column",
+  "headline": "Senior Accountant",
+  "name": "Thu Ha Bui",
+  "email": "thuha.bui.acc@example.com",
+  "phone": "+84 24 3974 5566",
+  "location": "Hanoi, Vietnam",
+  "links": [],
+  "summary": "Senior accountant with 7 years of experience in financial reporting under VAS and IFRS, tax compliance and month-end closing for manufacturing companies.",
+  "education": [
+    {
+      "institution": "National Economics University",
+      "degree": "Bachelor of Accounting",
+      "field_of_study": "Accounting and Auditing",
+      "start_date": "2011-09",
+      "end_date": "2015-06",
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "company": "Hanoi Steel Components JSC",
+      "title": "Senior Accountant",
+      "location": "Hanoi",
+      "start_date": "2019-03",
+      "end_date": "Present",
+      "highlights": [
+        "Prepared monthly and annual financial statements under VAS and IFRS.",
+        "Shortened month-end closing from 10 to 6 working days by standardizing reconciliations in Excel and MISA.",
+        "Coordinated with Big Four auditors during annual audits."
+      ]
+    },
+    {
+      "company": "Deloitte Vietnam",
+      "title": "Audit Associate",
+      "location": "Hanoi",
+      "start_date": "2015-08",
+      "end_date": "2019-02",
+      "highlights": [
+        "Audited manufacturing and retail clients with revenue up to USD 200 million."
+      ]
+    }
+  ],
+  "skills": ["IFRS", "VAS", "Tax compliance", "MISA", "SAP FI", "Excel", "Financial reporting"],
+  "projects": [],
+  "certifications": [
+    {"name": "ACCA", "issuer": "Association of Chartered Certified Accountants", "date": "2020-12"},
+    {"name": "Vietnamese CPA", "issuer": "Ministry of Finance", "date": "2022-01"}
+  ]
+}

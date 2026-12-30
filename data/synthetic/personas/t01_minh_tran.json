@@ -1,0 +1,60 @@
+{
+  "resume_id": "t01_minh_tran",
+  "template": "one_column",
+  "headline": "Junior AI Engineer",
+  "name": "Minh Tran",
+  "email": "minh.tran.dev@example.com",
+  "phone": "+84 912 345 678",
+  "location": "Ho Chi Minh City, Vietnam",
+  "links": ["github.com/minhtran-demo"],
+  "summary": "Junior AI engineer with 1.5 years of experience building NLP and retrieval-augmented generation (RAG) features in Python. Comfortable taking models from notebook to a FastAPI service running in Docker.",
+  "education": [
+    {
+      "institution": "University of Science, VNU-HCM",
+      "degree": "Bachelor of Science",
+      "field_of_study": "Computer Science",
+      "start_date": "2019-09",
+      "end_date": "2023-06",
+      "gpa": "3.4/4.0"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Lotus Analytics",
+      "title": "AI Engineer",
+      "location": "Ho Chi Minh City",
+      "start_date": "2023-08",
+      "end_date": "Present",
+      "highlights": [
+        "Built a RAG chatbot over 12,000 internal documents using LangChain and FAISS, cutting support ticket volume by 18%.",
+        "Fine-tuned a PhoBERT classifier for customer intent detection (F1 0.91).",
+        "Deployed models as FastAPI services with Docker on AWS EC2."
+      ]
+    },
+    {
+      "company": "BlueWave Software",
+      "title": "Machine Learning Intern",
+      "location": "Ho Chi Minh City",
+      "start_date": "2023-01",
+      "end_date": "2023-06",
+      "highlights": [
+        "Cleaned and labeled 5,000 product reviews for sentiment analysis.",
+        "Trained baseline models with scikit-learn and reported results to the team."
+      ]
+    }
+  ],
+  "skills": ["Python", "PyTorch", "scikit-learn", "LangChain", "FAISS", "FastAPI", "Docker", "SQL", "Git", "AWS"],
+  "projects": [
+    {
+      "name": "Vietnamese News Summarizer",
+      "description": "Abstractive summarizer for Vietnamese news articles built on a fine-tuned ViT5 model.",
+      "technologies": ["Python", "Hugging Face Transformers", "ViT5"],
+      "start_date": "2022-09",
+      "end_date": "2022-12"
+    }
+  ],
+  "certifications": [
+    {"name": "AWS Certified Cloud Practitioner", "issuer": "Amazon Web Services", "date": "2024-03"},
+    {"name": "IELTS 7.0", "issuer": "British Council", "date": "2022-05"}
+  ]
+}

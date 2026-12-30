@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ p.name }} - Resume</title>
+<style>
+  @page { size: A4; margin: 14mm 14mm; }
+  body { font-family: Arial, Helvetica, sans-serif; font-size: 9.5pt; color: #2b2b2b; line-height: 1.35; margin: 0; }
+  header { text-align: center; margin-bottom: 10px; }
+  h1 { font-size: 24pt; margin: 0; color: #1f5fa8; font-weight: 700; }
+  .headline { font-size: 11pt; letter-spacing: 3px; text-transform: uppercase; color: #777; margin-top: 2px; }
+  .grid { display: grid; grid-template-columns: 31% 1fr; gap: 0 18px; border-top: 2px solid #1f5fa8; padding-top: 8px; }
+  .left { border-right: 1px solid #ccc; padding-right: 12px; }
+  h2 { font-size: 11pt; color: #1f5fa8; margin: 10px 0 4px; border-bottom: 1px dotted #999; padding-bottom: 2px; }
+  .k { font-weight: bold; font-size: 8.5pt; color: #555; margin-top: 4px; }
+  .item { margin-bottom: 7px; }
+  .title { font-weight: bold; }
+  .dates { color: #1f5fa8; font-style: italic; font-size: 9pt; }
+  ul { margin: 2px 0 0 0; padding-left: 16px; }
+  ul.plain { list-style: none; padding-left: 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>{{ p.name }}</h1>
+  <div class="headline">{{ p.headline }}</div>
+</header>
+<div class="grid">
+  <div class="left">
+    <h2>Contact</h2>
+    {% if p.email %}<div class="k">Email</div><div>{{ p.email }}</div>{% endif %}
+    {% if p.phone %}<div class="k">Phone</div><div>{{ p.phone }}</div>{% endif %}
+    {% if p.location %}<div class="k">Location</div><div>{{ p.location }}</div>{% endif %}
+    {% for l in p.links %}<div class="k">Link</div><div>{{ l }}</div>{% endfor %}
+
+    {% if p.skills %}
+    <h2>Skills</h2>
+    <ul>{% for s in p.skills %}<li>{{ s }}</li>{% endfor %}</ul>
+    {% endif %}
+
+    {% if p.education %}
+    <h2>Education</h2>
+    {% for e in p.education %}
+    <div class="item">
+      <div class="title">{{ e.degree }}{% if e.field_of_study %}, {{ e.field_of_study }}{% endif %}</div>
+      <div>{{ e.institution }}</div>
+      <div class="dates">{{ e.start_date | d }} – {{ e.end_date | d }}</div>
+      {% if e.gpa %}<div>GPA {{ e.gpa }}</div>{% endif %}
+    </div>
+    {% endfor %}
+    {% endif %}
+
+    {% if p.certifications %}
+    <h2>Certifications</h2>
+    <ul class="plain">{% for c in p.certifications %}<li class="item"><b>{{ c.name }}</b>{% if c.issuer %}<br>{{ c.issuer }}{% endif %}{% if c.date %}, {{ c.date | d }}{% endif %}</li>{% endfor %}</ul>
+    {% endif %}
+  </div>
+
+  <div class="right">
+    {% if p.summary %}
+    <h2>Summary</h2>
+    <div>{{ p.summary }}</div>
+    {% endif %}
+
+    {% if p.experience %}
+    <h2>Work Experience</h2>
+    {% for e in p.experience %}
+    <div class="item">
+      <div><span class="title">{{ e.title }}</span> &nbsp;<span class="dates">{{ e.start_date | d }} – {{ e.end_date | d }}</span></div>
+      <div><b>{{ e.company }}</b>{% if e.location %} · {{ e.location }}{% endif %}</div>
+      <ul>{% for h in e.highlights %}<li>{{ h }}</li>{% endfor %}</ul>
+    </div>
+    {% endfor %}
+    {% endif %}
+
+    {% if p.projects %}
+    <h2>Projects</h2>
+    {% for pr in p.projects %}
+    <div class="item">
+      <div class="title">{{ pr.name }}{% if pr.start_date %} <span class="dates">({{ pr.start_date | d }} – {{ pr.end_date | d }})</span>{% endif %}</div>
+      <div>{{ pr.description }}</div>
+      {% if pr.technologies %}<div><i>Technologies: {{ pr.technologies | join(", ") }}</i></div>{% endif %}
+    </div>
+    {% endfor %}
+    {% endif %}
+  </div>
+</div>
+</body>
+</html>

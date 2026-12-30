@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ p.name }} - Resume</title>
+<style>
+  @page { size: A4; margin: 16mm 18mm; }
+  body { font-family: Georgia, "Times New Roman", serif; font-size: 10.5pt; color: #222; line-height: 1.35; }
+  h1 { font-size: 22pt; margin: 0; letter-spacing: 1px; }
+  .headline { font-size: 12pt; color: #555; margin: 2px 0 6px; }
+  .contact { font-size: 9.5pt; color: #333; border-bottom: 1.5px solid #222; padding-bottom: 8px; }
+  h2 { font-size: 11.5pt; text-transform: uppercase; letter-spacing: 1.5px; margin: 14px 0 4px;
+       border-bottom: 0.5px solid #999; padding-bottom: 2px; }
+  .row { display: flex; justify-content: space-between; }
+  .item { margin-bottom: 7px; }
+  .title { font-weight: bold; }
+  .sub { font-style: italic; }
+  .dates { white-space: nowrap; color: #444; }
+  ul { margin: 2px 0 0 0; padding-left: 18px; }
+  li { margin-bottom: 1px; }
+</style>
+</head>
+<body>
+  <h1>{{ p.name }}</h1>
+  <div class="headline">{{ p.headline }}</div>
+  <div class="contact">
+    {{ ([p.email, p.phone, p.location] + p.links) | select | join("  |  ") }}
+  </div>
+
+  {% if p.summary %}
+  <h2>Summary</h2>
+  <div>{{ p.summary }}</div>
+  {% endif %}
+
+  {% if p.experience %}
+  <h2>Work Experience</h2>
+  {% for e in p.experience %}
+  <div class="item">
+    <div class="row"><span class="title">{{ e.title }}</span>
+      <span class="dates">{{ e.start_date | d }} – {{ e.end_date | d }}</span></div>
+    <div class="sub">{{ e.company }}{% if e.location %}, {{ e.location }}{% endif %}</div>
+    <ul>{% for h in e.highlights %}<li>{{ h }}</li>{% endfor %}</ul>
+  </div>
+  {% endfor %}
+  {% endif %}
+
+  {% if p.education %}
+  <h2>Education</h2>
+  {% for e in p.education %}
+  <div class="item">
+    <div class="row"><span class="title">{{ e.institution }}</span>
+      <span class="dates">{{ e.start_date | d }} – {{ e.end_date | d }}</span></div>
+    <div class="sub">{{ e.degree }}{% if e.field_of_study %} in {{ e.field_of_study }}{% endif %}{% if e.gpa %} &nbsp;·&nbsp; GPA: {{ e.gpa }}{% endif %}</div>
+  </div>
+  {% endfor %}
+  {% endif %}
+
+  {% if p.projects %}
+  <h2>Projects</h2>
+  {% for pr in p.projects %}
+  <div class="item">
+    <div class="row"><span class="title">{{ pr.name }}</span>
+      {% if pr.start_date %}<span class="dates">{{ pr.start_date | d }} – {{ pr.end_date | d }}</span>{% endif %}</div>
+    <div>{{ pr.description }}{% if pr.technologies %} <i>Tech: {{ pr.technologies | join(", ") }}</i>{% endif %}</div>
+  </div>
+  {% endfor %}
+  {% endif %}
+
+  {% if p.skills %}
+  <h2>Skills</h2>
+  <div>{{ p.skills | join(", ") }}</div>
+  {% endif %}
+
+  {% if p.certifications %}
+  <h2>Certifications</h2>
+  <ul>{% for c in p.certifications %}<li>{{ c.name }}{% if c.issuer %} – {{ c.issuer }}{% endif %}{% if c.date %} ({{ c.date | d }}){% endif %}</li>{% endfor %}</ul>
+  {% endif %}
+</body>
+</html>

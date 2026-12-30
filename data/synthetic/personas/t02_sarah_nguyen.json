@@ -1,0 +1,59 @@
+{
+  "resume_id": "t02_sarah_nguyen",
+  "template": "two_column",
+  "headline": "Backend Developer",
+  "name": "Sarah Nguyen",
+  "email": "sarah.nguyen.work@example.com",
+  "phone": "(028) 3812 4567",
+  "location": "Da Nang, Vietnam",
+  "links": ["linkedin.com/in/sarah-nguyen-demo"],
+  "summary": "Backend developer with 3 years of experience designing REST APIs and data pipelines in Python and Go. Recently started working with LLM APIs to add search and summarization features to internal tools.",
+  "education": [
+    {
+      "institution": "Da Nang University of Technology",
+      "degree": "Bachelor of Engineering",
+      "field_of_study": "Information Technology",
+      "start_date": "2016-09",
+      "end_date": "2021-06",
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "company": "Harbor Logistics Tech",
+      "title": "Backend Developer",
+      "location": "Da Nang",
+      "start_date": "2022-03",
+      "end_date": "Present",
+      "highlights": [
+        "Designed REST APIs in Go serving 2 million requests per day for shipment tracking.",
+        "Migrated a monolithic PostgreSQL schema to partitioned tables, reducing query latency by 35%.",
+        "Integrated the OpenAI API to summarize customer complaint emails for the support team."
+      ]
+    },
+    {
+      "company": "Sunrise Digital",
+      "title": "Junior Python Developer",
+      "location": "Da Nang",
+      "start_date": "2021-07",
+      "end_date": "2022-02",
+      "highlights": [
+        "Maintained Django back-office applications for e-commerce clients.",
+        "Wrote ETL jobs with Airflow to load sales data into the reporting warehouse."
+      ]
+    }
+  ],
+  "skills": ["Go", "Python", "Django", "PostgreSQL", "Redis", "Airflow", "Kubernetes", "REST API design", "OpenAI API"],
+  "projects": [
+    {
+      "name": "Open Bus Tracker",
+      "description": "Real-time bus location map for Da Nang using public GPS feeds and WebSockets.",
+      "technologies": ["Go", "WebSocket", "Leaflet"],
+      "start_date": null,
+      "end_date": null
+    }
+  ],
+  "certifications": [
+    {"name": "Certified Kubernetes Application Developer (CKAD)", "issuer": "The Linux Foundation", "date": "2023-11"}
+  ]
+}

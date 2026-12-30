@@ -1,0 +1,60 @@
+{
+  "resume_id": "t03_laura_pham",
+  "template": "sidebar_color",
+  "headline": "Digital Marketing Specialist",
+  "name": "Laura Pham",
+  "email": "laura.pham.mkt@example.com",
+  "phone": "+84 908 765 432",
+  "location": "Hanoi, Vietnam",
+  "links": ["laurapham-portfolio.example.com"],
+  "summary": "Digital marketing specialist with 4 years of experience running paid social and SEO campaigns for consumer brands. Data-driven: I plan budgets from funnel analytics and A/B test every major creative.",
+  "education": [
+    {
+      "institution": "Foreign Trade University",
+      "degree": "Bachelor of Business Administration",
+      "field_of_study": "Marketing",
+      "start_date": "2015-09",
+      "end_date": "2019-06",
+      "gpa": "3.6/4.0"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Saigon Beverage Co.",
+      "title": "Digital Marketing Specialist",
+      "location": "Hanoi",
+      "start_date": "2021-04",
+      "end_date": "Present",
+      "highlights": [
+        "Managed a monthly paid social budget of USD 40,000 across Facebook and TikTok.",
+        "Raised online sales conversion rate from 1.8% to 3.1% through landing-page A/B testing.",
+        "Built weekly performance dashboards in Google Looker Studio for the brand team."
+      ]
+    },
+    {
+      "company": "Kite Media Agency",
+      "title": "Marketing Executive",
+      "location": "Hanoi",
+      "start_date": "2019-07",
+      "end_date": "2021-03",
+      "highlights": [
+        "Wrote SEO content plans for 6 retail clients, growing organic traffic by 60% on average.",
+        "Coordinated influencer campaigns with 30+ creators."
+      ]
+    }
+  ],
+  "skills": ["Facebook Ads", "TikTok Ads", "Google Analytics 4", "SEO", "Looker Studio", "A/B Testing", "Copywriting", "Excel"],
+  "projects": [
+    {
+      "name": "Tet Holiday Campaign 2023",
+      "description": "Integrated Tet campaign that reached 3.2 million users and doubled January online sales.",
+      "technologies": ["TikTok Ads", "Facebook Ads"],
+      "start_date": "2022-12",
+      "end_date": "2023-02"
+    }
+  ],
+  "certifications": [
+    {"name": "Google Ads Search Certification", "issuer": "Google", "date": "2022-08"},
+    {"name": "Meta Certified Digital Marketing Associate", "issuer": "Meta", "date": "2021-10"}
+  ]
+}
