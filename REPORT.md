@@ -119,7 +119,8 @@ I kept both changes: A2 gives the model more of the evidence for 1% more cost, a
 ## 6. Limitations
 
 - **Small and self-made test data.** Text PDFs score 1.000 partly because I generated them in clean layouts.
-- **Labels may lean towards the system.** The 5 scan/image labels began as model drafts that I corrected by hand.
+- **Labels may lean towards the system.** The 5 scan/image labels began as model drafts. The AI assistant corrected them and
+  I checked them against the originals.
 - **Some metrics flatter the system.** Quotes are checked by code before scoring, so quote validity (1.0) is guaranteed by
   design. Citation precision checks the page, not whether the quote supports the claim.
 - **Questions about all candidates** get only two chunks per person. Four of them still miss some evidence, and the approach would
