@@ -1,0 +1,988 @@
+{
+  "14": {
+    "name": "Warren Taylor",
+    "email": "warren.taylor@gmail.com",
+    "phone": "1-202-555-0122",
+    "education": [
+      {
+        "institution": "Cornell University",
+        "degree": "Master",
+        "field_of_study": "Computer Applications",
+        "start_date": "2017-09",
+        "end_date": "2018-09",
+        "gpa": null
+      },
+      {
+        "institution": null,
+        "degree": "Bachelor",
+        "field_of_study": "Computer Science",
+        "start_date": "2016-09",
+        "end_date": "2017-09",
+        "gpa": null
+      }
+    ],
+    "experience": [
+      {
+        "company": "Info Tech Solutions",
+        "title": "Data Scientist",
+        "location": "New York",
+        "start_date": "2018-10",
+        "end_date": "Present",
+        "highlights": [
+          "To predict house prices using time series analysis and neural networks",
+          "Identify factors that predict which employees will have the best performance and which will benefit from a change in their job position using machine learning.",
+          "Designed the information architecture and model of an organization's assets",
+          "Coordinated with the stakeholders on project progress.",
+          "Involved in the continuous enhancements and finding the best solution."
+        ]
+      },
+      {
+        "company": "JP Morgan Asset Management",
+        "title": "Data Scientist Consultant",
+        "location": "Florida",
+        "start_date": "2018-05",
+        "end_date": "2018-09",
+        "highlights": [
+          "Predictiing the Stock price using sentiment analysis model.",
+          "Finding the stock market daily patterns and creating a meaningful solution to the business.",
+          "Identifing the Mulit bagger stocks using machine learning and AI"
+        ]
+      }
+    ],
+    "skills": [
+      "Python",
+      "R",
+      "NLTK",
+      "OpenCV",
+      "SQL",
+      "SAS",
+      "SPSS",
+      "STATA",
+      "PowerBI",
+      "Spotfire",
+      "Communication",
+      "Motivation to learn",
+      "Result-oriented",
+      "Analytical mind",
+      "Enthusiasm & optimism",
+      "Critical Thinking",
+      "Presentation Skills"
+    ],
+    "projects": [],
+    "certifications": [
+      {
+        "name": "OpenCV, Python",
+        "issuer": "AI Solution Tech - Florida",
+        "date": "2019-01"
+      },
+      {
+        "name": "Matplotlib & GCP",
+        "issuer": "Cloud Solutions - New York",
+        "date": "2019-09"
+      }
+    ],
+    "_source": "hand-corrected draft"
+  },
+  "780": {
+    "name": "Nigel Stracke",
+    "email": null,
+    "phone": "+1 (555) 685 6365",
+    "education": [
+      {
+        "institution": "UNIVERSITY OF ILLINOIS AT CHICAGO",
+        "degree": "Bachelor's Degree",
+        "field_of_study": "Information Technology",
+        "start_date": null,
+        "end_date": null,
+        "gpa": null
+      }
+    ],
+    "experience": [
+      {
+        "company": null,
+        "title": "DEVOPS ENGINEER SENIOR SPECIALIST",
+        "location": "Houston, TX",
+        "start_date": "2015-05",
+        "end_date": "Present",
+        "highlights": [
+          "Workflow design and development",
+          "Ongoing support of developed solutions",
+          "Script design and development",
+          "Proficient with Unix/Linux including SSH, Telnet",
+          "DevOps tool research, selection, proof of concept, installation and configuration",
+          "Source control repository design and implementation",
+          "Participate in process analysis and documentation"
+        ]
+      },
+      {
+        "company": null,
+        "title": "DEVOPS ENGINEER, SENIOR",
+        "location": "Philadelphia, PA",
+        "start_date": "2011-05",
+        "end_date": "2014-12",
+        "highlights": [
+          "Work closely and team with Developers, QA and Cloud Operations to develop and maintain the Cloud Supply Chain frameworks, technologies and feedback tools",
+          "Ensure each phase of the Cloud Supply Chain from product management, through development, QA, Staging and into Production is fully automated, as frictionless as possible utilizing CI and CD. At each stage metrics and monitoring will fully visualize the Supply Chain status for the entire product team. Automate everything possible!!",
+          "Manage the costs of the development environments using labeling and automatic VM removal",
+          "Establish and maintain the infrastructure to support automated unit, system and load testing",
+          "Model the cloud infrastructure costs of new candidate releases",
+          "Take an active part in a culture that is nimble, energized, customer centric as is typical in a leading SaaS company",
+          "Ensure information security best practices and policies are implemented in your designs"
+        ]
+      },
+      {
+        "company": null,
+        "title": "DEVOPS ENGINEER SENIOR",
+        "location": "Chicago, IL",
+        "start_date": "2007-09",
+        "end_date": "2010-11",
+        "highlights": [
+          "Communicates clearly and concisely, both orally and in writing",
+          "Conducts research and make proactive decisions and recommendations on standards, products, and services in support of the Unified Commerce Platform",
+          "Implements all technologies in accordance with Information Security's guiding principles for highly sensitive data",
+          "Implements and maintains system configurations and baselines to support secure application development software control best practices and standards",
+          "Provides support to team members in order to achieve partners, business, and customer results",
+          "Cultivates an environment where associates respect and adhere to company standards of integrity and ethics",
+          "Solving a problem with a software development mindset"
+        ]
+      }
+    ],
+    "skills": [
+      "highly available platforms",
+      "problem solving",
+      "client service",
+      "monitoring",
+      "logging",
+      "management tools",
+      "AW",
+      "web application architecture",
+      "TCP/IP",
+      "HTTP",
+      "cloud network",
+      "security topologies",
+      "open source technologies",
+      "cloud services",
+      "ITIL",
+      "work well under pressure",
+      "application performance",
+      "prioritise tasks"
+    ],
+    "projects": [],
+    "certifications": [],
+    "_source": "hand-corrected draft"
+  },
+  "9ed5a3667eb5d8da": {
+    "name": "Brandon Davies",
+    "email": null,
+    "phone": "890-555-0401",
+    "education": [],
+    "experience": [
+      {
+        "company": "Expedia Group",
+        "title": "Web Designer",
+        "location": "New York",
+        "start_date": "2018-01",
+        "end_date": "2020-05",
+        "highlights": [
+          "Planning site designs, functionality and navigation, along with audience funnels and data capture points.",
+          "Building wireframes & prototypes which were then turned into functional and responsive digital products.",
+          "Reviewing UX with multiple teams and making necessary edits to accommodate technical or business concerns. Raised UX scores by 38%.",
+          "Handling all composition, color, illustration, typography, and branding for projects."
+        ]
+      },
+      {
+        "company": "FarePortal",
+        "title": "Web Designer",
+        "location": "New York",
+        "start_date": "2018-02",
+        "end_date": "2018-12",
+        "highlights": [
+          "Designing, building, and maintaining marketing email creative using data-driven responsive templates.",
+          "Providing expertise on industry standards, best practices, and proper coding techniques to achieve correct rendering in all email environments.",
+          "Performing quality assurance and troubleshooting code rendering across multiple desktop and mobile devices. Improved customer retention by 17%.",
+          "Creating landing pages using WordPress CMS."
+        ]
+      }
+    ],
+    "skills": [
+      "WordPress",
+      "Drupal",
+      "Joomla",
+      "HTML5",
+      "CSS",
+      "JS",
+      "jQuery",
+      "Adobe Photoshop",
+      "Illustrator",
+      "Sketch",
+      "Time management",
+      "Deadline-driven",
+      "Effective communicator",
+      "Team player",
+      "Energetic and inventive"
+    ],
+    "projects": [],
+    "certifications": [],
+    "_source": "hand-corrected draft"
+  },
+  "Image_37": {
+    "name": "RON PHOENIX",
+    "email": "ronnyphoenix@gmail.com",
+    "phone": "+1-5491-295-157",
+    "education": [
+      {
+        "institution": "Xavier High School",
+        "degree": "High School Diploma",
+        "field_of_study": null,
+        "start_date": "2002-09",
+        "end_date": "2007-06",
+        "gpa": null
+      },
+      {
+        "institution": "New York University",
+        "degree": "Bachelor of Computer Science",
+        "field_of_study": "Computer Science",
+        "start_date": "2007-10",
+        "end_date": "2011-06",
+        "gpa": null
+      }
+    ],
+    "experience": [
+      {
+        "company": "BitowFi",
+        "title": "Blockchain Developer",
+        "location": "Dallas, TX",
+        "start_date": "2018-01",
+        "end_date": "2022-07",
+        "highlights": [
+          "BitowFi is one of the leading regulated institutions of digital assets in the USA.",
+          "Closely collaborated with the product and dev teams to improve the efficiency of the platform by 25%",
+          "Built 5 reusable cross-chain libraries",
+          "Participated in the development of 3 new tools and integrated them into the platform",
+          "Assisted in developing the backend that became the foundation for the intersection between Web3 and FinTech",
+          "Participated in 5+ open source community projects, met with stakeholders, and mentored and tutored 3 junior developers"
+        ]
+      },
+      {
+        "company": "FroanX",
+        "title": "Javascript Developer",
+        "location": "New York, NY",
+        "start_date": "2014-09",
+        "end_date": "2017-11",
+        "highlights": [
+          "FroanX combines credit cards, payments, and expenses into one experience.",
+          "Participated in the development and maintenance of the application",
+          "Led the team of 2 developers to develop a front-end reporting system for FroanX's internal clients",
+          "Developed software that helped customers to simulate loans which increased the loans by 10%",
+          "Designed and developed 2 micro-services"
+        ]
+      },
+      {
+        "company": "Deex Finance",
+        "title": "Junior Developer",
+        "location": "New York, NY",
+        "start_date": "2012-12",
+        "end_date": "2014-02",
+        "highlights": [
+          "Deex Finance offers online payment processing and commerce solutions for Internet businesses.",
+          "Competed 10+ projects",
+          "Improved user interfaces by updating menus to be more intuitive, attracting 5% more clients than the previous quarter",
+          "Participated in developing a complex bookkeeping system that handled financial transactions 60% more efficiently than the previous one",
+          "Improved database performance by 12% by using materialized views and stored procedures"
+        ]
+      }
+    ],
+    "skills": [
+      "Blockchain Technology",
+      "Web3",
+      "JavaScript",
+      "Python",
+      "Golang",
+      "Cryptography",
+      "Consenus Algorithms",
+      "Smart Contracts",
+      "Distributed Systems",
+      "Data Structures",
+      "OOPs",
+      "DeFi Protocols",
+      "Solidity",
+      "Web Development"
+    ],
+    "projects": [
+      {
+        "name": "ConanSwap",
+        "description": "ConanSwap is a decentralized exchange (DEX) that allows trading cryptocurrencies and tokens on the Ethereum network.",
+        "start_date": "2021-02",
+        "end_date": "2022-04",
+        "technologies": []
+      }
+    ],
+    "certifications": [],
+    "_source": "hand-corrected draft"
+  },
+  "Image_83": {
+    "name": "Torie Ward",
+    "email": null,
+    "phone": "+1 (555) 905 1224",
+    "education": [
+      {
+        "institution": "MASSACHUSETTS COLLEGE OF ART",
+        "degree": "Bachelor's",
+        "field_of_study": "Computer Science",
+        "start_date": null,
+        "end_date": null,
+        "gpa": null
+      }
+    ],
+    "experience": [
+      {
+        "company": "BEIER-HALVORSON",
+        "title": "Specialist Testing",
+        "location": "Houston, TX",
+        "start_date": "2020-02",
+        "end_date": "Present",
+        "highlights": [
+          "Experience in test reporting and generation reports containing Execution summary, test coverage, in process defect density, Defect Aging, schedule variance, root cause analysis on not a defect",
+          "Understanding of Lean-Agile principles and hold work experience from Scrum practices",
+          "Able and willing to work in a high pressure and delivery-oriented team",
+          "Assist in the development and delivery of test plans, procedures, checklists and reports for testing events including unit, regression, integration, user acceptance, cyber security and system testing",
+          "Support the testing lead representing testing activities and progress working with the Government test team",
+          "Provide testing support of user requirements of simple to complex business functions",
+          "Review user application system requirements documentation",
+          "Experience with Test Automation tools"
+        ]
+      },
+      {
+        "company": "STEHR, BRAUN AND GLOVER",
+        "title": "Specialist Testing",
+        "location": "Houston, TX",
+        "start_date": "2016-06",
+        "end_date": "2019-12",
+        "highlights": [
+          "Completion of Blue Chip training and experience with Blue Chip systems capabilities and/or processes",
+          "Knowledge of medical and healthcare industry terminology",
+          "Familiarity with benefit provisions and group contracts, GEMS (Salesforce)",
+          "Familiarity with the analysis, verification and testing of benefit/contract",
+          "Familiarity with BlueSTAR",
+          "PC proficiency to include Word, Excel, PowerPoint and Outlook",
+          "Familiar with trade surveillance related external laws, rules, regulation (such as FINRA rules, Market Abuse Regulation), internal policies, standards and procedures (such as Market Conduct Risk Framework [38]) and industry guidance (such as best practices from the FICC Markets Standards Board)",
+          "Experience using surveillance tools such as SMARTS and Actimize Surveillance",
+          "ASPA QKA designation or actuarial examinations"
+        ]
+      }
+    ],
+    "skills": [
+      "Conceptual",
+      "analytical methods",
+      "biochemical methods",
+      "cell based methods",
+      "Quality Control",
+      "student confidentiality",
+      "test security practices",
+      "general office procedures",
+      "filing systems",
+      "data collection",
+      "interpretation methods",
+      "student services",
+      "student retention",
+      "job-related software programs",
+      "internet-based testing platforms",
+      "verbal communication",
+      "written communication",
+      "interpersonal skills",
+      "MS Office suite",
+      "Excel",
+      "data analytics",
+      "pivot tables",
+      "lookups"
+    ],
+    "projects": [],
+    "certifications": [],
+    "_source": "hand-corrected draft"
+  },
+  "t01_minh_tran": {
+    "name": "Minh Tran",
+    "email": "minh.tran.dev@example.com",
+    "phone": "+84 912 345 678",
+    "education": [
+      {
+        "institution": "University of Science, VNU-HCM",
+        "degree": "Bachelor of Science",
+        "field_of_study": "Computer Science",
+        "start_date": "2019-09",
+        "end_date": "2023-06",
+        "gpa": "3.4/4.0"
+      }
+    ],
+    "experience": [
+      {
+        "company": "Lotus Analytics",
+        "title": "AI Engineer",
+        "location": "Ho Chi Minh City",
+        "start_date": "2023-08",
+        "end_date": "Present",
+        "highlights": [
+          "Built a RAG chatbot over 12,000 internal documents using LangChain and FAISS, cutting support ticket volume by 18%.",
+          "Fine-tuned a PhoBERT classifier for customer intent detection (F1 0.91).",
+          "Deployed models as FastAPI services with Docker on AWS EC2."
+        ]
+      },
+      {
+        "company": "BlueWave Software",
+        "title": "Machine Learning Intern",
+        "location": "Ho Chi Minh City",
+        "start_date": "2023-01",
+        "end_date": "2023-06",
+        "highlights": [
+          "Cleaned and labeled 5,000 product reviews for sentiment analysis.",
+          "Trained baseline models with scikit-learn and reported results to the team."
+        ]
+      }
+    ],
+    "skills": [
+      "Python",
+      "PyTorch",
+      "scikit-learn",
+      "LangChain",
+      "FAISS",
+      "FastAPI",
+      "Docker",
+      "SQL",
+      "Git",
+      "AWS"
+    ],
+    "projects": [
+      {
+        "name": "Vietnamese News Summarizer",
+        "description": "Abstractive summarizer for Vietnamese news articles built on a fine-tuned ViT5 model.",
+        "start_date": "2022-09",
+        "end_date": "2022-12",
+        "technologies": [
+          "Python",
+          "Hugging Face Transformers",
+          "ViT5"
+        ]
+      }
+    ],
+    "certifications": [
+      {
+        "name": "AWS Certified Cloud Practitioner",
+        "issuer": "Amazon Web Services",
+        "date": "2024-03"
+      },
+      {
+        "name": "IELTS 7.0",
+        "issuer": "British Council",
+        "date": "2022-05"
+      }
+    ],
+    "_source": "synthetic persona"
+  },
+  "t02_sarah_nguyen": {
+    "name": "Sarah Nguyen",
+    "email": "sarah.nguyen.work@example.com",
+    "phone": "(028) 3812 4567",
+    "education": [
+      {
+        "institution": "Da Nang University of Technology",
+        "degree": "Bachelor of Engineering",
+        "field_of_study": "Information Technology",
+        "start_date": "2016-09",
+        "end_date": "2021-06",
+        "gpa": null
+      }
+    ],
+    "experience": [
+      {
+        "company": "Harbor Logistics Tech",
+        "title": "Backend Developer",
+        "location": "Da Nang",
+        "start_date": "2022-03",
+        "end_date": "Present",
+        "highlights": [
+          "Designed REST APIs in Go serving 2 million requests per day for shipment tracking.",
+          "Migrated a monolithic PostgreSQL schema to partitioned tables, reducing query latency by 35%.",
+          "Integrated the OpenAI API to summarize customer complaint emails for the support team."
+        ]
+      },
+      {
+        "company": "Sunrise Digital",
+        "title": "Junior Python Developer",
+        "location": "Da Nang",
+        "start_date": "2021-07",
+        "end_date": "2022-02",
+        "highlights": [
+          "Maintained Django back-office applications for e-commerce clients.",
+          "Wrote ETL jobs with Airflow to load sales data into the reporting warehouse."
+        ]
+      }
+    ],
+    "skills": [
+      "Go",
+      "Python",
+      "Django",
+      "PostgreSQL",
+      "Redis",
+      "Airflow",
+      "Kubernetes",
+      "REST API design",
+      "OpenAI API"
+    ],
+    "projects": [
+      {
+        "name": "Open Bus Tracker",
+        "description": "Real-time bus location map for Da Nang using public GPS feeds and WebSockets.",
+        "start_date": null,
+        "end_date": null,
+        "technologies": [
+          "Go",
+          "WebSocket",
+          "Leaflet"
+        ]
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Certified Kubernetes Application Developer (CKAD)",
+        "issuer": "The Linux Foundation",
+        "date": "2023-11"
+      }
+    ],
+    "_source": "synthetic persona"
+  },
+  "t03_laura_pham": {
+    "name": "Laura Pham",
+    "email": "laura.pham.mkt@example.com",
+    "phone": "+84 908 765 432",
+    "education": [
+      {
+        "institution": "Foreign Trade University",
+        "degree": "Bachelor of Business Administration",
+        "field_of_study": "Marketing",
+        "start_date": "2015-09",
+        "end_date": "2019-06",
+        "gpa": "3.6/4.0"
+      }
+    ],
+    "experience": [
+      {
+        "company": "Saigon Beverage Co.",
+        "title": "Digital Marketing Specialist",
+        "location": "Hanoi",
+        "start_date": "2021-04",
+        "end_date": "Present",
+        "highlights": [
+          "Managed a monthly paid social budget of USD 40,000 across Facebook and TikTok.",
+          "Raised online sales conversion rate from 1.8% to 3.1% through landing-page A/B testing.",
+          "Built weekly performance dashboards in Google Looker Studio for the brand team."
+        ]
+      },
+      {
+        "company": "Kite Media Agency",
+        "title": "Marketing Executive",
+        "location": "Hanoi",
+        "start_date": "2019-07",
+        "end_date": "2021-03",
+        "highlights": [
+          "Wrote SEO content plans for 6 retail clients, growing organic traffic by 60% on average.",
+          "Coordinated influencer campaigns with 30+ creators."
+        ]
+      }
+    ],
+    "skills": [
+      "Facebook Ads",
+      "TikTok Ads",
+      "Google Analytics 4",
+      "SEO",
+      "Looker Studio",
+      "A/B Testing",
+      "Copywriting",
+      "Excel"
+    ],
+    "projects": [
+      {
+        "name": "Tet Holiday Campaign 2023",
+        "description": "Integrated Tet campaign that reached 3.2 million users and doubled January online sales.",
+        "start_date": "2022-12",
+        "end_date": "2023-02",
+        "technologies": [
+          "TikTok Ads",
+          "Facebook Ads"
+        ]
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Google Ads Search Certification",
+        "issuer": "Google",
+        "date": "2022-08"
+      },
+      {
+        "name": "Meta Certified Digital Marketing Associate",
+        "issuer": "Meta",
+        "date": "2021-10"
+      }
+    ],
+    "_source": "synthetic persona"
+  },
+  "t04_daniel_le": {
+    "name": "Daniel Le",
+    "email": "daniel.le.ml@example.com",
+    "phone": "+84 935 112 233",
+    "education": [
+      {
+        "institution": "National University of Singapore",
+        "degree": "Master of Computing",
+        "field_of_study": "Artificial Intelligence",
+        "start_date": "2019-08",
+        "end_date": "2020-12",
+        "gpa": null
+      },
+      {
+        "institution": "Ho Chi Minh City University of Technology",
+        "degree": "Bachelor of Engineering",
+        "field_of_study": "Computer Engineering",
+        "start_date": "2014-09",
+        "end_date": "2019-06",
+        "gpa": "8.1/10"
+      }
+    ],
+    "experience": [
+      {
+        "company": "Nexa Fintech",
+        "title": "Senior Machine Learning Engineer",
+        "location": "Ho Chi Minh City",
+        "start_date": "2023-02",
+        "end_date": "Present",
+        "highlights": [
+          "Led a team of 3 engineers building an LLM-based invoice extraction pipeline (OCR + GPT-4o + validation rules) that processes 50,000 invoices per month with 96% field accuracy.",
+          "Designed the evaluation framework: 1,200 labeled documents, field-level F1 and cost-per-document tracking in CI.",
+          "Reduced inference cost by 40% by routing easy documents to a fine-tuned small model.",
+          "Introduced hybrid retrieval (BM25 + embeddings) with a cross-encoder reranker for the internal policy chatbot."
+        ]
+      },
+      {
+        "company": "VisionLab Vietnam",
+        "title": "Computer Vision Engineer",
+        "location": "Ho Chi Minh City",
+        "start_date": "2021-01",
+        "end_date": "2023-01",
+        "highlights": [
+          "Trained YOLOv5 and Detectron2 models for retail shelf monitoring deployed in 300 stores.",
+          "Built a data labeling workflow in Label Studio and managed a team of 6 annotators.",
+          "Optimized models with ONNX Runtime and TensorRT to run at 25 FPS on edge devices."
+        ]
+      },
+      {
+        "company": "National University of Singapore",
+        "title": "Research Assistant",
+        "location": "Singapore",
+        "start_date": "2020-03",
+        "end_date": "2020-12",
+        "highlights": [
+          "Researched weakly supervised object detection; co-authored one workshop paper."
+        ]
+      }
+    ],
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Hugging Face Transformers",
+      "LangChain",
+      "OpenAI API",
+      "OCR",
+      "YOLO",
+      "Detectron2",
+      "ONNX Runtime",
+      "TensorRT",
+      "Elasticsearch",
+      "Docker",
+      "Kubernetes",
+      "MLflow",
+      "GCP"
+    ],
+    "projects": [
+      {
+        "name": "Resume Parser Benchmark",
+        "description": "Open-source benchmark comparing rule-based, OCR and LLM approaches for resume parsing on 500 synthetic resumes.",
+        "start_date": "2024-05",
+        "end_date": "2024-08",
+        "technologies": [
+          "Python",
+          "Tesseract",
+          "Gemini API"
+        ]
+      },
+      {
+        "name": "Traffic Sign Detector",
+        "description": "Real-time Vietnamese traffic sign detector trained on 20,000 annotated images.",
+        "start_date": "2021-06",
+        "end_date": "2021-09",
+        "technologies": [
+          "YOLOv8",
+          "OpenCV"
+        ]
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Google Cloud Professional Machine Learning Engineer",
+        "issuer": "Google Cloud",
+        "date": "2023-06"
+      },
+      {
+        "name": "Deep Learning Specialization",
+        "issuer": "DeepLearning.AI",
+        "date": "2020-02"
+      }
+    ],
+    "_source": "synthetic persona"
+  },
+  "t05_anna_vo": {
+    "name": "Anna Vo",
+    "email": "anna.vo.data@example.com",
+    "phone": "0977 456 123",
+    "education": [
+      {
+        "institution": "Can Tho University",
+        "degree": "Bachelor of Science",
+        "field_of_study": "Statistics",
+        "start_date": "2018-09",
+        "end_date": "2022-06",
+        "gpa": "3.2/4.0"
+      }
+    ],
+    "experience": [
+      {
+        "company": "Mekong Retail Group",
+        "title": "Data Analyst",
+        "location": "Can Tho",
+        "start_date": "2022-08",
+        "end_date": "Present",
+        "highlights": [
+          "Built 15 Power BI dashboards used by 40 store managers for daily sales tracking.",
+          "Automated the weekly sales report with SQL and Python, saving 6 hours of manual work per week.",
+          "Ran a basket analysis that informed a cross-selling promotion (+7% average order value)."
+        ]
+      }
+    ],
+    "skills": [
+      "SQL",
+      "Power BI",
+      "Excel",
+      "Python",
+      "pandas",
+      "Statistics"
+    ],
+    "projects": [
+      {
+        "name": "Customer Churn Prediction",
+        "description": "Course project predicting telecom customer churn with logistic regression and random forest (AUC 0.84).",
+        "start_date": "2023-03",
+        "end_date": "2023-05",
+        "technologies": [
+          "Python",
+          "scikit-learn"
+        ]
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Microsoft Certified: Power BI Data Analyst Associate",
+        "issuer": "Microsoft",
+        "date": "2023-09"
+      }
+    ],
+    "_source": "synthetic persona"
+  },
+  "t06_kevin_hoang": {
+    "name": "Kevin Hoang",
+    "email": "kevin.hoang.fe@example.com",
+    "phone": "+84 386 220 119",
+    "education": [
+      {
+        "institution": "Posts and Telecommunications Institute of Technology",
+        "degree": "Bachelor of Engineering",
+        "field_of_study": "Software Engineering",
+        "start_date": "2017-09",
+        "end_date": "2021-06",
+        "gpa": null
+      }
+    ],
+    "experience": [
+      {
+        "company": "Pixelcraft Studio",
+        "title": "Frontend Developer",
+        "location": "Hanoi",
+        "start_date": "2022-01",
+        "end_date": "Present",
+        "highlights": [
+          "Rebuilt the customer portal in React 18 and TypeScript, improving Lighthouse performance score from 52 to 91.",
+          "Created a shared design-system library with Storybook used by 4 product teams.",
+          "Added an AI writing assistant to the CMS editor by calling a hosted LLM API."
+        ]
+      },
+      {
+        "company": "Pixelcraft Studio",
+        "title": "Frontend Intern",
+        "location": "Hanoi",
+        "start_date": "2021-06",
+        "end_date": "2021-12",
+        "highlights": [
+          "Implemented landing pages from Figma designs with HTML, SCSS and Vue.js."
+        ]
+      }
+    ],
+    "skills": [
+      "React",
+      "TypeScript",
+      "JavaScript",
+      "Next.js",
+      "Vue.js",
+      "Tailwind CSS",
+      "Storybook",
+      "Jest",
+      "Figma"
+    ],
+    "projects": [
+      {
+        "name": "Hanoi Food Map",
+        "description": "Progressive web app listing 800 street-food stalls with offline support.",
+        "start_date": "2023-04",
+        "end_date": "2023-07",
+        "technologies": [
+          "Next.js",
+          "Mapbox"
+        ]
+      }
+    ],
+    "certifications": [],
+    "_source": "synthetic persona"
+  },
+  "t07_linh_do": {
+    "name": "Linh Do",
+    "email": "linh.do.qa@example.com",
+    "phone": null,
+    "education": [
+      {
+        "institution": "Hue University of Sciences",
+        "degree": "Bachelor of Science",
+        "field_of_study": "Information Technology",
+        "start_date": "2014-09",
+        "end_date": "2018-06",
+        "gpa": null
+      }
+    ],
+    "experience": [
+      {
+        "company": "Lacviet Bank Digital",
+        "title": "Senior QA Automation Engineer",
+        "location": "Hue",
+        "start_date": "2021-05",
+        "end_date": "Present",
+        "highlights": [
+          "Built an end-to-end test suite with Cypress and Playwright covering 450 user flows.",
+          "Integrated tests into GitLab CI, cutting regression testing time from 3 days to 4 hours.",
+          "Mentored 4 junior testers."
+        ]
+      },
+      {
+        "company": "Hue Software Outsourcing",
+        "title": "QA Engineer",
+        "location": "Hue",
+        "start_date": "2018-07",
+        "end_date": "2021-04",
+        "highlights": [
+          "Wrote and executed manual test cases for Japanese clients.",
+          "Automated API tests with Postman and Newman."
+        ]
+      }
+    ],
+    "skills": [
+      "Cypress",
+      "Playwright",
+      "Selenium",
+      "Postman",
+      "JavaScript",
+      "Python",
+      "GitLab CI",
+      "JIRA"
+    ],
+    "projects": [],
+    "certifications": [
+      {
+        "name": "ISTQB Certified Tester Foundation Level",
+        "issuer": "ISTQB",
+        "date": "2019-04"
+      },
+      {
+        "name": "JLPT N3",
+        "issuer": "Japan Foundation",
+        "date": "2020-12"
+      }
+    ],
+    "_source": "synthetic persona"
+  },
+  "t08_thu_ha_bui": {
+    "name": "Thu Ha Bui",
+    "email": "thuha.bui.acc@example.com",
+    "phone": "+84 24 3974 5566",
+    "education": [
+      {
+        "institution": "National Economics University",
+        "degree": "Bachelor of Accounting",
+        "field_of_study": "Accounting and Auditing",
+        "start_date": "2011-09",
+        "end_date": "2015-06",
+        "gpa": null
+      }
+    ],
+    "experience": [
+      {
+        "company": "Hanoi Steel Components JSC",
+        "title": "Senior Accountant",
+        "location": "Hanoi",
+        "start_date": "2019-03",
+        "end_date": "Present",
+        "highlights": [
+          "Prepared monthly and annual financial statements under VAS and IFRS.",
+          "Shortened month-end closing from 10 to 6 working days by standardizing reconciliations in Excel and MISA.",
+          "Coordinated with Big Four auditors during annual audits."
+        ]
+      },
+      {
+        "company": "Deloitte Vietnam",
+        "title": "Audit Associate",
+        "location": "Hanoi",
+        "start_date": "2015-08",
+        "end_date": "2019-02",
+        "highlights": [
+          "Audited manufacturing and retail clients with revenue up to USD 200 million."
+        ]
+      }
+    ],
+    "skills": [
+      "IFRS",
+      "VAS",
+      "Tax compliance",
+      "MISA",
+      "SAP FI",
+      "Excel",
+      "Financial reporting"
+    ],
+    "projects": [],
+    "certifications": [
+      {
+        "name": "ACCA",
+        "issuer": "Association of Chartered Certified Accountants",
+        "date": "2020-12"
+      },
+      {
+        "name": "Vietnamese CPA",
+        "issuer": "Ministry of Finance",
+        "date": "2022-01"
+      }
+    ],
+    "_source": "synthetic persona"
+  }
+}

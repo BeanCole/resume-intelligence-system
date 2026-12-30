@@ -1,0 +1,86 @@
+{
+  "_reviewed": true,
+  "_source_file": "14.png",
+  "name": "Warren Taylor",
+  "email": "warren.taylor@gmail.com",
+  "phone": "1-202-555-0122",
+  "education": [
+    {
+      "institution": "Cornell University",
+      "degree": "Master",
+      "field_of_study": "Computer Applications",
+      "start_date": "2017-09",
+      "end_date": "2018-09",
+      "gpa": null
+    },
+    {
+      "institution": null,
+      "degree": "Bachelor",
+      "field_of_study": "Computer Science",
+      "start_date": "2016-09",
+      "end_date": "2017-09",
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "company": "Info Tech Solutions",
+      "title": "Data Scientist",
+      "location": "New York",
+      "start_date": "2018-10",
+      "end_date": "Present",
+      "highlights": [
+        "To predict house prices using time series analysis and neural networks",
+        "Identify factors that predict which employees will have the best performance and which will benefit from a change in their job position using machine learning.",
+        "Designed the information architecture and model of an organization's assets",
+        "Coordinated with the stakeholders on project progress.",
+        "Involved in the continuous enhancements and finding the best solution."
+      ]
+    },
+    {
+      "company": "JP Morgan Asset Management",
+      "title": "Data Scientist Consultant",
+      "location": "Florida",
+      "start_date": "2018-05",
+      "end_date": "2018-09",
+      "highlights": [
+        "Predictiing the Stock price using sentiment analysis model.",
+        "Finding the stock market daily patterns and creating a meaningful solution to the business.",
+        "Identifing the Mulit bagger stocks using machine learning and AI"
+      ]
+    }
+  ],
+  "skills": [
+    "Python",
+    "R",
+    "NLTK",
+    "OpenCV",
+    "SQL",
+    "SAS",
+    "SPSS",
+    "STATA",
+    "PowerBI",
+    "Spotfire",
+    "Communication",
+    "Motivation to learn",
+    "Result-oriented",
+    "Analytical mind",
+    "Enthusiasm & optimism",
+    "Critical Thinking",
+    "Presentation Skills"
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "OpenCV, Python",
+      "issuer": "AI Solution Tech - Florida",
+      "date": "2019-01-10"
+    },
+    {
+      "name": "Matplotlib & GCP",
+      "issuer": "Cloud Solutions - New York",
+      "date": "2019-09-17"
+    }
+  ],
+  "_notes": "Proposed by Claude from the original image; reviewed and approved by the user (_reviewed set by the user). Bachelor entry prints no institution, only the Master entry shows 'Cornell University' -> institution=null (user decision; the model guessed 'Cornell University'). Typos kept as printed: 'Predictiing', 'Identifing', 'Mulit'. Skills = 'Skills' + 'Personal Skills' lists; 'Languages' section excluded per convention."
+}

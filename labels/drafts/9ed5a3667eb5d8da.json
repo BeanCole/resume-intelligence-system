@@ -1,0 +1,56 @@
+{
+  "_reviewed": true,
+  "_source_file": "9ed5a3667eb5d8da.pdf",
+  "name": "Brandon Davies",
+  "email": null,
+  "phone": "890-555-0401",
+  "education": [],
+  "experience": [
+    {
+      "company": "Expedia Group",
+      "title": "Web Designer",
+      "location": "New York",
+      "start_date": "2018-01",
+      "end_date": "2020-05",
+      "highlights": [
+        "Planning site designs, functionality and navigation, along with audience funnels and data capture points.",
+        "Building wireframes & prototypes which were then turned into functional and responsive digital products.",
+        "Reviewing UX with multiple teams and making necessary edits to accommodate technical or business concerns. Raised UX scores by 38%.",
+        "Handling all composition, color, illustration, typography, and branding for projects."
+      ]
+    },
+    {
+      "company": "FarePortal",
+      "title": "Web Designer",
+      "location": "New York",
+      "start_date": "2018-02",
+      "end_date": "2018-12",
+      "highlights": [
+        "Designing, building, and maintaining marketing email creative using data-driven responsive templates.",
+        "Providing expertise on industry standards, best practices, and proper coding techniques to achieve correct rendering in all email environments.",
+        "Performing quality assurance and troubleshooting code rendering across multiple desktop and mobile devices. Improved customer retention by 17%.",
+        "Creating landing pages using WordPress CMS."
+      ]
+    }
+  ],
+  "skills": [
+    "WordPress",
+    "Drupal",
+    "Joomla",
+    "HTML5",
+    "CSS",
+    "JS",
+    "jQuery",
+    "Adobe Photoshop",
+    "Illustrator",
+    "Sketch",
+    "Time management",
+    "Deadline-driven",
+    "Effective communicator",
+    "Team player",
+    "Energetic and inventive"
+  ],
+  "projects": [],
+  "certifications": [],
+  "_notes": "Proposed by Claude from the original scan; reviewed and approved by the user (_reviewed set by the user). Model output matched the resume; no field changed. No email and no education section on the resume (email=null, education=[]). 'Adobe Photoshop & Illustrator' split into 2 skills. Personal details (birth date, nationality, driving license) are not schema fields."
+}

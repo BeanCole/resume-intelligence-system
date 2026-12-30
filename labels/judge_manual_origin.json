@@ -1,0 +1,61 @@
+{
+  "note": "origin: 'system' = real baseline answer; 'altered' = answer written by Claude with a possible deliberate error, to test whether the judge catches mistakes",
+  "items": {
+    "j01": {
+      "gold_id": "q19",
+      "origin": "system"
+    },
+    "j02": {
+      "gold_id": "q17",
+      "origin": "altered"
+    },
+    "j03": {
+      "gold_id": "q32",
+      "origin": "altered"
+    },
+    "j04": {
+      "gold_id": "q31",
+      "origin": "system"
+    },
+    "j05": {
+      "gold_id": "q03",
+      "origin": "altered"
+    },
+    "j06": {
+      "gold_id": "q20",
+      "origin": "system"
+    },
+    "j07": {
+      "gold_id": "q28",
+      "origin": "altered"
+    },
+    "j08": {
+      "gold_id": "q02",
+      "origin": "altered"
+    },
+    "j09": {
+      "gold_id": "q05",
+      "origin": "system"
+    },
+    "j10": {
+      "gold_id": "q04",
+      "origin": "system"
+    },
+    "j11": {
+      "gold_id": "q16",
+      "origin": "altered"
+    },
+    "j12": {
+      "gold_id": "q29",
+      "origin": "system"
+    },
+    "j13": {
+      "gold_id": "q12",
+      "origin": "system"
+    },
+    "j14": {
+      "gold_id": "q26",
+      "origin": "system"
+    }
+  }
+}

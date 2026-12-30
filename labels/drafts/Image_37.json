@@ -1,0 +1,97 @@
+{
+  "_reviewed": true,
+  "_source_file": "Image_37.pdf",
+  "name": "RON PHOENIX",
+  "email": "ronnyphoenix@gmail.com",
+  "phone": "+1-5491-295-157",
+  "education": [
+    {
+      "institution": "Xavier High School",
+      "degree": "High School Diploma",
+      "field_of_study": null,
+      "start_date": "2002-09",
+      "end_date": "2007-06",
+      "gpa": null
+    },
+    {
+      "institution": "New York University",
+      "degree": "Bachelor of Computer Science",
+      "field_of_study": "Computer Science",
+      "start_date": "2007-10",
+      "end_date": "2011-06",
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "company": "BitowFi",
+      "title": "Blockchain Developer",
+      "location": "Dallas, TX",
+      "start_date": "2018-01",
+      "end_date": "2022-07",
+      "highlights": [
+        "BitowFi is one of the leading regulated institutions of digital assets in the USA.",
+        "Closely collaborated with the product and dev teams to improve the efficiency of the platform by 25%",
+        "Built 5 reusable cross-chain libraries",
+        "Participated in the development of 3 new tools and integrated them into the platform",
+        "Assisted in developing the backend that became the foundation for the intersection between Web3 and FinTech",
+        "Participated in 5+ open source community projects, met with stakeholders, and mentored and tutored 3 junior developers"
+      ]
+    },
+    {
+      "company": "FroanX",
+      "title": "Javascript Developer",
+      "location": "New York, NY",
+      "start_date": "2014-09",
+      "end_date": "2017-11",
+      "highlights": [
+        "FroanX combines credit cards, payments, and expenses into one experience.",
+        "Participated in the development and maintenance of the application",
+        "Led the team of 2 developers to develop a front-end reporting system for FroanX's internal clients",
+        "Developed software that helped customers to simulate loans which increased the loans by 10%",
+        "Designed and developed 2 micro-services"
+      ]
+    },
+    {
+      "company": "Deex Finance",
+      "title": "Junior Developer",
+      "location": "New York, NY",
+      "start_date": "2012-12",
+      "end_date": "2014-02",
+      "highlights": [
+        "Deex Finance offers online payment processing and commerce solutions for Internet businesses.",
+        "Competed 10+ projects",
+        "Improved user interfaces by updating menus to be more intuitive, attracting 5% more clients than the previous quarter",
+        "Participated in developing a complex bookkeeping system that handled financial transactions 60% more efficiently than the previous one",
+        "Improved database performance by 12% by using materialized views and stored procedures"
+      ]
+    }
+  ],
+  "skills": [
+    "Blockchain Technology",
+    "Web3",
+    "JavaScript",
+    "Python",
+    "Golang",
+    "Cryptography",
+    "Consenus Algorithms",
+    "Smart Contracts",
+    "Distributed Systems",
+    "Data Structures",
+    "OOPs",
+    "DeFi Protocols",
+    "Solidity",
+    "Web Development"
+  ],
+  "projects": [
+    {
+      "name": "ConanSwap",
+      "description": "ConanSwap is a decentralized exchange (DEX) that allows trading cryptocurrencies and tokens on the Ethereum network.",
+      "start_date": "2021-02",
+      "end_date": "2022-04",
+      "technologies": []
+    }
+  ],
+  "certifications": [],
+  "_notes": "Proposed by Claude from the original scan; reviewed and approved by the user (_reviewed set by the user). Skills = 'SKILLS' tags + 'INDUSTRY EXPERTISE' list (DeFi Protocols, Solidity, Web Development); 'STRENGTHS' section (Collaboration, Attention to Detail, Prioritizing) excluded per convention. Typos kept as printed: 'Consenus Algorithms', 'Competed 10+ projects'. References section ignored (not a schema field)."
+}

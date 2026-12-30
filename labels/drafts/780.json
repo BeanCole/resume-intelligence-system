@@ -1,0 +1,90 @@
+{
+  "_reviewed": true,
+  "_source_file": "780.png",
+  "name": "Nigel Stracke",
+  "email": null,
+  "phone": "+1 (555) 685 6365",
+  "education": [
+    {
+      "institution": "UNIVERSITY OF ILLINOIS AT CHICAGO",
+      "degree": "Bachelor's Degree",
+      "field_of_study": "Information Technology",
+      "start_date": null,
+      "end_date": null,
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "company": null,
+      "title": "DEVOPS ENGINEER SENIOR SPECIALIST",
+      "location": "Houston, TX",
+      "start_date": "2015-05",
+      "end_date": "Present",
+      "highlights": [
+        "Workflow design and development",
+        "Ongoing support of developed solutions",
+        "Script design and development",
+        "Proficient with Unix/Linux including SSH, Telnet",
+        "DevOps tool research, selection, proof of concept, installation and configuration",
+        "Source control repository design and implementation",
+        "Participate in process analysis and documentation"
+      ]
+    },
+    {
+      "company": null,
+      "title": "DEVOPS ENGINEER, SENIOR",
+      "location": "Philadelphia, PA",
+      "start_date": "2011-05",
+      "end_date": "2014-12",
+      "highlights": [
+        "Work closely and team with Developers, QA and Cloud Operations to develop and maintain the Cloud Supply Chain frameworks, technologies and feedback tools",
+        "Ensure each phase of the Cloud Supply Chain from product management, through development, QA, Staging and into Production is fully automated, as frictionless as possible utilizing CI and CD. At each stage metrics and monitoring will fully visualize the Supply Chain status for the entire product team. Automate everything possible!!",
+        "Manage the costs of the development environments using labeling and automatic VM removal",
+        "Establish and maintain the infrastructure to support automated unit, system and load testing",
+        "Model the cloud infrastructure costs of new candidate releases",
+        "Take an active part in a culture that is nimble, energized, customer centric as is typical in a leading SaaS company",
+        "Ensure information security best practices and policies are implemented in your designs"
+      ]
+    },
+    {
+      "company": null,
+      "title": "DEVOPS ENGINEER SENIOR",
+      "location": "Chicago, IL",
+      "start_date": "2007-09",
+      "end_date": "2010-11",
+      "highlights": [
+        "Communicates clearly and concisely, both orally and in writing",
+        "Conducts research and make proactive decisions and recommendations on standards, products, and services in support of the Unified Commerce Platform",
+        "Implements all technologies in accordance with Information Security's guiding principles for highly sensitive data",
+        "Implements and maintains system configurations and baselines to support secure application development software control best practices and standards",
+        "Provides support to team members in order to achieve partners, business, and customer results",
+        "Cultivates an environment where associates respect and adhere to company standards of integrity and ethics",
+        "Solving a problem with a software development mindset"
+      ]
+    }
+  ],
+  "skills": [
+    "highly available platforms",
+    "problem solving",
+    "client service",
+    "monitoring",
+    "logging",
+    "management tools",
+    "AW",
+    "web application architecture",
+    "TCP/IP",
+    "HTTP",
+    "cloud network",
+    "security topologies",
+    "open source technologies",
+    "cloud services",
+    "ITIL",
+    "work well under pressure",
+    "application performance",
+    "prioritise tasks"
+  ],
+  "projects": [],
+  "certifications": [],
+  "_notes": "Proposed by Claude from the original image; reviewed and approved by the user (_reviewed set by the user). Resume lists no company names (company=null). SKILLS section is written as sentences; skill phrases are copied word-for-word from those sentences. 'AW' is printed as-is on the resume."
+}
