@@ -26,8 +26,9 @@ Main choices (each step is described in the [README](README.md#how-it-works)):
 
 **Data.** 24 resumes: 8 text PDFs generated from invented personas, and 16 scans or images from a public
 [Kaggle dataset](https://www.kaggle.com/datasets/hadikp/resume-data-pdf) (MIT licence).
-Extraction labels cover the 8 generated resumes and 5 scans/images. The 35 questions are 14 single-candidate, 10
-multi-candidate, 4 comparison and 7 unanswerable. I added the last 10 after the first version scored 25 of 25.
+Extraction labels cover the 8 generated resumes, taken from their personas, and 5 scans/images, checked field by field against
+the original. Labels record what is printed, typos included (`labels/LABELING_GUIDE.md`). The 35 questions are 14
+single-candidate, 10 multi-candidate, 4 comparison and 7 unanswerable. I added the last 10 after the first version scored 25 of 25.
 
 **How each metric is computed**
 
@@ -77,10 +78,11 @@ resume, and **B** repairs citations. `eval` reproduces any column with `PER_CAND
 | Evidence recall | 0.880 | 0.924 | 0.951 | 0.880 | **0.951** |
 | Answers citing a correct source | 26/27 | 28/28 | 28/28 | 27/27 | **28/28** |
 | Citations replaced or lost | 5/47 | 3/50 | 3/52 | 0/47 | **0/52** |
+| Full evaluation cost (USD, at paid prices) | 0.1595 | 0.1607 | 0.1613 | 0.1595 | **0.1613** |
+| Model time per question | 2.14 s | 2.17 s | 2.37 s | 2.14 s | **2.37 s** |
 
 - **A** did not help: the system stopped refusing but answered wrongly, because search found only one of the two numbers.
-- **A2** fixed that question. Two to four full resumes are small enough to send: a full evaluation would cost USD 0.1613 instead
-  of 0.1595, and model time per question went from 2.14 s to 2.37 s.
+- **A2** fixed that question. Two to four full resumes are small enough to send, for 1% more cost.
 - **B** finds a misplaced quote elsewhere in the same resume, or drops it. No answer becomes more correct, but on top of A2 it
   replaces 3 irrelevant quotes with the right ones, at no extra cost.
 
