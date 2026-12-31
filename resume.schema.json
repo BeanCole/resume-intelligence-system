@@ -74,6 +74,7 @@
       "description": "Provenance, not part of the evaluated fields",
       "properties": {
         "source_file": {"type": "string"},
+        "source_sha256": {"type": "string", "description": "Hash of the source file; index uses it to recognise the same resume"},
         "file_type": {"enum": ["text_pdf", "scanned_pdf", "image"]},
         "num_pages": {"type": "integer"},
         "pages": {

@@ -64,7 +64,8 @@ and `answers.jsonl` one answer per line:
 {"id": "1", "answer": "Linh Do's email address is linh.do.qa@example.com.", "citations": [{"resume_id": "t07_linh_do", "page": 1, "quote": "linh.do.qa@example.com"}], "answerable": true}
 ```
 
-`resume_id` is the file name without its extension.
+`resume_id` is the file name without its extension. If two files share a name, the extension is added (`cv.pdf` and `cv.png`
+become `cv_pdf` and `cv_png`).
 
 ## How it works
 

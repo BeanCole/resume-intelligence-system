@@ -8,8 +8,10 @@ A PDF can mix text and scanned pages; the decision is made per page.
 """
 from __future__ import annotations
 
+import hashlib
 import io
 import re
+from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -53,6 +55,27 @@ def resume_id_for(path: Path) -> str:
     return re.sub(r"[^A-Za-z0-9_.-]+", "_", path.stem)
 
 
+def file_digest(path: Path) -> str:
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def assign_ids(files: list[Path]) -> dict[Path, str]:
+    """resume_id per file: the file stem, or stem_ext when several files share a stem (cv.pdf + cv.png), so that no
+    resume silently replaces another."""
+    stems = Counter(resume_id_for(f).lower() for f in files)
+    ids, used = {}, {s for s, n in stems.items() if n == 1}
+    for f in files:
+        rid = resume_id_for(f)
+        if stems[rid.lower()] > 1:
+            base = rid = f"{rid}_{f.suffix.lstrip('.').lower()}"
+            n = 2
+            while rid.lower() in used:          # same name and extension in two sub-folders
+                rid, n = f"{base}_{n}", n + 1
+            used.add(rid.lower())
+        ids[f] = rid
+    return ids
+
+
 def path_order(p: Path) -> list[str]:
     """Case-insensitive sort key: Windows and Linux order paths differently, and the resume order ends up in the
     prompt (and so in the cache key)."""
@@ -92,9 +115,9 @@ def image_to_text(png: bytes, source: str | None = None) -> tuple[str, str]:
     return ocr_image(png), "ocr"
 
 
-def load_document(path: str | Path, scan_source: str | None = None) -> Document:
+def load_document(path: str | Path, scan_source: str | None = None, resume_id: str | None = None) -> Document:
     path = Path(path)
-    rid = resume_id_for(path)
+    rid = resume_id or resume_id_for(path)
     ext = path.suffix.lower()
     if ext == ".pdf":
         pdf = fitz.open(path)

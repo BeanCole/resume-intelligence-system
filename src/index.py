@@ -49,34 +49,45 @@ def embed_query(text: str) -> np.ndarray:
     return v / np.linalg.norm(v)
 
 
-def collect_resumes(input_dir: Path) -> list[dict]:
-    from .extract import run_extract  # local import: avoids loading the LLM stack when unused
-    from .loaders import list_resumes, path_order, resume_id_for
+def _read_extracted(folder: Path) -> list[dict]:
+    from .loaders import path_order
 
-    input_dir = Path(input_dir)
-    resumes: dict[str, dict] = {}
-    for jf in sorted(input_dir.rglob("*.json"), key=path_order):
+    out = []
+    for jf in sorted(folder.rglob("*.json"), key=path_order):
         try:
             d = json.loads(jf.read_text(encoding="utf-8"))
         except (json.JSONDecodeError, UnicodeDecodeError):
             continue
         if isinstance(d, dict) and "meta" in d and "name" in d:
-            resumes[d.get("resume_id") or jf.stem] = d
-    raw = [f for f in list_resumes(input_dir) if resume_id_for(f) not in resumes]
-    if raw:
-        cache_out = config.WORK_DIR / "extracted"
-        known = {}
-        if cache_out.exists():
-            for jf in cache_out.glob("*.json"):
-                known[jf.stem] = jf
-        todo = [f for f in raw if resume_id_for(f) not in known]
-        if todo:
-            print(f"index: {len(todo)} raw resume(s) without extracted JSON -> extracting first")
-            run_extract(input_dir, cache_out)   # LLM calls are cached, so re-extracting known files is free
-        for f in raw:
-            jf = cache_out / f"{resume_id_for(f)}.json"
-            if jf.exists():
-                resumes[resume_id_for(f)] = json.loads(jf.read_text(encoding="utf-8"))
+            out.append({**d, "resume_id": d.get("resume_id") or jf.stem})
+    return out
+
+
+def collect_resumes(input_dir: Path) -> list[dict]:
+    from .extract import run_extract  # local import: avoids loading the LLM stack when unused
+    from .loaders import assign_ids, file_digest, list_resumes
+
+    input_dir = Path(input_dir)
+    resumes = {r["resume_id"]: r for r in _read_extracted(input_dir)}
+    raw = list_resumes(input_dir)
+    if not raw:
+        return list(resumes.values())
+    # An earlier extraction is reused only for a file with the same CONTENT. The name is not enough: another folder
+    # can hold a different resume with the same file name.
+    known = {}
+    for r in _read_extracted(config.WORK_DIR / "extracted") + list(resumes.values()):
+        ok = not any("failed" in w for w in r["meta"].get("warnings", []))
+        if ok and r["meta"].get("source_sha256"):
+            known[r["meta"]["source_sha256"]] = r
+    ids = assign_ids(raw)
+    digests = {f: file_digest(f) for f in raw}
+    fresh = {}
+    if any(d not in known for d in digests.values()):
+        print("index: extracting raw resumes first (responses already in cache/ are reused)")
+        fresh = {r["resume_id"]: r for r in run_extract(input_dir, config.WORK_DIR / "index_extracted")}
+    for f in raw:
+        r = known.get(digests[f]) or fresh[ids[f]]
+        resumes[ids[f]] = {**r, "resume_id": ids[f]}
     return list(resumes.values())
 
 

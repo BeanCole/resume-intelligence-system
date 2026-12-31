@@ -8,7 +8,7 @@ from pathlib import Path
 import jsonschema
 
 from . import config, llm
-from .loaders import Document, list_resumes, load_document
+from .loaders import Document, assign_ids, file_digest, list_resumes, load_document
 from .normalize import normalize_resume
 
 EXTRACT_SYSTEM = """You extract structured data from a resume. Return ONE JSON object, no prose.
@@ -61,6 +61,7 @@ def extract_document(doc: Document) -> dict:
     result = {"resume_id": doc.resume_id, **normalize_resume(raw)}
     result["meta"] = {
         "source_file": Path(doc.path).name,
+        "source_sha256": file_digest(doc.path),
         "file_type": doc.file_type,
         "num_pages": len(doc.pages),
         "pages": [{"page": p.num, "text": p.text, "source": p.source} for p in doc.pages],
@@ -75,16 +76,16 @@ def run_extract(input_dir: Path, output_dir: Path, scan_source: str | None = Non
     if not files:
         raise SystemExit(f"No resumes (.pdf/.png/.jpg) found in {input_dir}")
     output_dir.mkdir(parents=True, exist_ok=True)
+    ids = assign_ids(files)
     results = []
     for i, f in enumerate(files, 1):
         t0 = time.time()
         try:
-            doc = load_document(f, scan_source)
+            doc = load_document(f, scan_source, ids[f])
             res = extract_document(doc)
         except Exception as e:  # noqa: BLE001 - one unreadable file must not stop the batch
             print(f"[{i}/{len(files)}] {f.name}: FAILED {type(e).__name__}: {e}")
-            from .loaders import resume_id_for
-            res = {"resume_id": resume_id_for(f), **normalize_resume({}),
+            res = {"resume_id": ids[f], **normalize_resume({}),
                    "meta": {"source_file": f.name, "num_pages": 0, "pages": [],
                             "warnings": [f"load failed: {type(e).__name__}: {str(e)[:200]}"]}}
         (output_dir / f"{res['resume_id']}.json").write_text(
