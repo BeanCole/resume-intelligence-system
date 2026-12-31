@@ -5,6 +5,7 @@
 | Tool | Used for |
 |---|---|
 | Claude Code (Claude Opus 5.5 and 5.6) | Planning, almost all code, drafts of the labels and questions, running experiments, drafts of the documents |
+| Claude (web) | A second review of the finished repository |
 | Gemini `gemini-3.5-flash-lite` | Part of the system itself: transcribes scans, extracts fields, answers questions, and judges answers |
 
 ## Who did what
@@ -56,7 +57,10 @@ would have marked the system wrong for reading the page correctly.
 
 - The assistant predicted that giving the model 6 passages per candidate instead of 3 would fix a question it had wrongly refused. The
   experiment showed it did not.
-- Its first version ran correctly on Windows, but in Docker without a key it scored 8 of 28 without reporting an error. We found this only by
-  running the container and comparing the numbers. The cause and fix are failure 8 in [REPORT.md](REPORT.md).
+- Its first version ran correctly on Windows, but in Docker without a key it scored 8 of 28 without reporting an error. Linux
+  compresses PNG images differently, so the cached scans were not found and counted as empty resumes. We found this only by running
+  the container and comparing the numbers. The cache now compares pixels, and a missing key stops the run.
+- It read the "8" in "Who has 8 years of experience?" as resume `8.png` and searched only that file. I found this by asking a second
+  AI assistant (Claude on the web) to review the repository.
 
 What I take from this: check the AI's explanation against the source, not only its result.

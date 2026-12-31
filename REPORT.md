@@ -2,28 +2,24 @@
 
 ## 1. Summary
 
-The system extracts resume fields with a micro F1 of **0.965** on 13 labelled resumes. It answers **27 of 28**
-answerable questions correctly (26 in two repeat runs) and refuses **7 of 7** unanswerable ones. Extracting 30 resumes costs about
-**USD 0.11**, against a limit of USD 2.
+The system extracts resume fields with a micro F1 of **0.965** on 13 labelled resumes. It answers **27 of 28** answerable
+questions correctly and refuses **7 of 7** unanswerable ones. Extracting 30 resumes costs about **USD 0.11** (limit: USD 2).
 
-The scores are probably optimistic. The test sets are small, they were drafted with an AI assistant (see
-[AI_USAGE.md](AI_USAGE.md)), and I tuned the system on the same 35 questions I report. The Task 2 gain in correct answers comes from a single question. Extraction is weakest on images
-(F1 0.851). Every wrong answer from the final system is to a "which candidates" question, where the model skips or adds a
-person.
-
-I also asked all 35 questions twice more without the cache. Both runs scored **26 of 28**, with 7 of 7 correct refusals, so
-the reported 27 is the best of three runs.
+These scores are probably optimistic. In two repeat runs without the cache, correct answers fell to **26 of 28**, so 27 is the
+best of three runs. The test sets are small and were drafted with an AI assistant ([AI_USAGE.md](AI_USAGE.md)), and I tuned the
+system on the same questions. The weakest areas are images (F1 0.851) and "which candidates" questions, where the model
+skips or adds people.
 
 ## 2. Approach
 
-- **Reading.** Text PDFs use their text layer. Scans and images are transcribed by `gemini-3.5-flash-lite`, with local OCR
-  as a fallback because the model sometimes returned an empty response.
+- **Reading.** Text PDFs use their text layer. `gemini-3.5-flash-lite` transcribes scans and images, with local OCR as a
+  fallback because the model sometimes returned nothing.
 - **Extraction.** One call per resume, then date normalisation and schema validation. Skills come only from skills-type
-  sections and are never inferred from job descriptions, which keeps precision high and labels consistent.
-- **Retrieval.** Pages are split at section headings (155 chunks). BM25 and a small local embedding model are combined with
-  Reciprocal Rank Fusion: BM25 catches exact names and tools, embeddings catch paraphrases.
-- **Answering.** Code, not a model, decides which resumes to search, based on the names in the question. Questions about all
-  candidates also get a short table of every profile, because top-K search alone would miss people.
+  sections, never from job descriptions, which keeps precision high and labels consistent.
+- **Retrieval.** Pages are split at section headings (155 chunks). BM25 catches exact names and tools, a small local embedding
+  model catches paraphrases, and Reciprocal Rank Fusion merges the two rankings.
+- **Answering.** Code decides which resumes to search from the names in the question. Questions about all candidates also get a
+  short table of every profile, because top-K search alone would miss people.
 - **Citations.** Every quote is checked against the resume text before it is returned.
 
 ## 3. Evaluation
@@ -39,12 +35,12 @@ was too easy to reveal anything.
 
 | Metric | Definition |
 |---|---|
-| Extraction P, R, F1 | Counts are summed over resumes. Name, email and phone must be equal after normalising case, accents and phone format; a wrong value counts as both a false positive and a false negative. List items are paired one to one by text similarity (0–100): skills ≥ 90, school ≥ 85, company ≥ 85 and job title ≥ 80, project and certificate names ≥ 80. |
-| Recall@K, MRR | A hit is a labelled resume page. Recall@K is the share of labelled pages among the first K pages found, averaged over questions. MRR averages 1 / rank of the first hit. Search covers all resumes, without using the names in the question. |
+| Extraction P, R, F1 | Counts are summed over resumes. Name, email and phone must be equal after normalising; a wrong value is both a false positive and a false negative. List items are paired by text similarity (0–100): skills ≥ 90, school and company ≥ 85, job title, project and certificate ≥ 80. |
+| Recall@K, MRR | Recall@K: share of labelled resume pages among the first K pages found. MRR: mean of 1 / rank of the first labelled page. Search covers all resumes. |
 | Evidence recall | Share of hand-marked evidence phrases that appear in the text sent to the model. |
-| Correct answers | An LLM judge (Gemini) compares each answer with the reference: every key fact must be there and nothing may contradict it. A refusal counts as wrong. |
+| Correct answers | A Gemini judge checks that every key fact of the reference is present and nothing contradicts it. A refusal is wrong. |
 | Citation accuracy | Share of citations that point to a labelled resume page. |
-| Correct refusals | Share of unanswerable questions where the system returns `answerable: false`. |
+| Correct refusals | Share of unanswerable questions returned with `answerable: false`. |
 
 **Extraction**
 
@@ -62,22 +58,17 @@ sources, so Recall@1 cannot reach 1. These scores only check the page, so I adde
 
 **Answers.** Correct 27/28, correct refusals 7/7, wrong refusals 0/28. All 52 citations point to a labelled source page.
 
-**LLM judge.** I graded 14 answers by hand: 8 real ones and 6 with deliberately planted errors. The final agreement is 14 of 14
-(kappa 1.0). My first pass agreed on only 12 of 14 (kappa 0.71): I had accepted two answers with a wrong number, and changed
-them after the AI assistant pointed out the mismatch. So 14 of 14 is not a fully independent result, and the altered answers
-were fairly easy to spot.
+**LLM judge.** I graded 14 answers by hand: 8 real ones and 6 with planted errors. Final agreement is 14 of 14 (kappa 1.0), but my
+first pass agreed on only 12 (kappa 0.71). I had accepted two wrong numbers and changed them after the AI assistant pointed out
+the mismatch, so 14 of 14 is not fully independent.
 
 ## 4. Task 2: improving the weakest part
 
-Images have the lowest extraction score, but 9 of the 10 missed items there come from one resume whose skills are written as
-sentences, where the label itself is debatable. I chose **answering over several candidates**, because its errors reach the user:
+Images have the lowest extraction score, but 9 of the 10 missed items come from one resume where the label itself is debatable.
+I chose **answering over several candidates**, because its errors reach the user: the model received only 88% of the evidence it
+needed, one comparison question was wrongly refused, and 5 of 47 citations were replaced by a merely similar line or lost.
 
-- The model received only 88% of the evidence it needed, and one comparison question was refused although both numbers are
-  in the resumes.
-- Of 47 citations written by the model, 6 did not match the chunk they named. The code then replaced 3 with a merely similar
-  line and dropped 2, leaving one answer with no citation.
-
-Each change was tested alone against the same baseline. `eval` reproduces any column when these environment variables are set:
+Each change was tested alone against the same baseline. `eval` reproduces any column with these environment variables:
 `PER_CANDIDATE_K` = 3 (baseline), 6 (A) or 100 (A2), and `CITATION_FIX` = `nearest_line` (baseline) or `relocate` (B).
 
 | | Baseline | A: 6 chunks per named candidate | A2: whole resume per named candidate | B: repair citations | **Final: A2 + B** |
@@ -91,30 +82,19 @@ Each change was tested alone against the same baseline. `eval` reproduces any co
 | Full evaluation cost (USD) | 0.1595 | 0.1607 | 0.1613 | 0.1595 | **0.1613** |
 | Model time per question | 2.14 s | 2.17 s | 2.37 s | 2.14 s | **2.37 s** |
 
-- **A** (3 to 6 chunks) did not fix the refused question, although I expected it to. The system stopped refusing but still
-  answered wrongly, because search found the number for only one of the two candidates.
-- **A2** fixed it. When a question names two to four people, their full resumes are small enough to send, at 1% more cost.
-- **B** looks for a misplaced quote in the rest of the same resume and drops it if it is nowhere. It does not make any answer
-  more correct. On top of A2 it replaces 3 irrelevant quotes with the right ones, which the main metrics cannot see
-  because they only check the page.
+- **A** did not help: the system stopped refusing but still answered wrongly, because search found the number for only one of the
+  two candidates.
+- **A2** fixed that question. The full resumes of two to four people are small enough to send, for 1% more cost.
+- **B** finds a misplaced quote elsewhere in the same resume, or drops it. No answer becomes more correct, but on top of A2 it
+  replaces 3 irrelevant quotes with the right ones. The main metrics miss this because they only check the page.
 
-**Does the gain hold up?** Metrics come from cached responses, so I repeated the questions on the final system with an empty
-cache (`scripts/repeat_qa.py`; answers are saved in `experiments/repeat_1` and `repeat_2`):
+**Does the gain hold up?** I repeated the final system twice with an empty cache (`scripts/repeat_qa.py`, answers in
+`experiments/repeat_*`). Both runs gave 26/28 correct answers and 7/7 correct refusals. One answer changed in each, and both changes
+were errors (failure 2). This variation is as large as A2's gain. The question A2 fixed stayed correct in all runs, but I did not
+repeat the baseline, so the improvement is not proven. Model time also doubled to 5.0–5.5 s with the same settings, so the time
+differences in the table are mostly service load.
 
-| Final system | Reported run | Repeat 1 | Repeat 2 |
-|---|---|---|---|
-| Correct answers | 27/28 | 26/28 | 26/28 |
-| Correct refusals | 7/7 | 7/7 | 7/7 |
-| Citations on a labelled page | 52/52 | 53/54 | 53/53 |
-| Model time per question | 2.4 s | 5.0 s | 5.5 s |
-
-- Even at temperature 0, one answer changed in each repeat, and both changes were errors (failure 2 below).
-- The run-to-run difference is as large as A2's gain. The question A2 fixed was correct in all three runs, but I did not repeat
-  the baseline, so I cannot claim a proven improvement in correct answers.
-- Response time doubled with the same settings. The time differences between variants above are therefore mostly service
-  load, not an effect of the changes.
-
-I kept both changes: A2 gives the model more of the evidence for 1% more cost, and B gives the reader the right quote for free.
+I kept both: A2 gives the model more of the evidence, and B gives the reader the right quote for free.
 
 ## 5. Failure examples
 
@@ -126,25 +106,20 @@ I kept both changes: A2 gives the model more of the evidence for 1% more cost, a
 | 4 | "Which candidates state a GPA…?" | Right answer, but Laura Pham's quote was "Digital marketing specialist with 4 years of experience…" | The model took the GPA from the profile table, which has no chunk IDs, and guessed one. Fixed by B. |
 | 5 | Resume `14`, Bachelor entry | Extracted "Cornell University". The resume prints no school there. | The model copied the school from the Master's entry. **Not fixed.** |
 | 6 | Resume `780`, skills written as sentences; scan `Image_83` | 9 and 4 labelled skills missed, such as "problem solving" and "verbal communication". | The model returns long phrases ("complex cloud network") and skips soft skills. **Not fixed.** |
-| 7 | "Who is the best fit for the AI Engineer role…?" | Correct choice, but Daniel Le is called "he". | The resume states no gender. No metric catches this. **Not fixed.** |
-| 8 | Evaluation in Docker without a key | Micro F1 fell to 0.70 and correct answers to 8/28, with no error. | Linux compresses PNGs differently, so cached scans were not found, and a missing key counted as an empty resume. Fixed: the cache now uses pixels, and a missing key stops the run. |
 
 ## 6. Limitations
 
-- **Small and self-made test data.** Text PDFs score 1.000 partly because I generated them in clean layouts.
-- **Labels may lean towards the system.** The 5 scan/image labels began as model drafts. The AI assistant corrected them and
-  I checked them against the originals.
-- **Some metrics flatter the system.** Quotes are checked by code before scoring, so quote validity (1.0) is guaranteed by
-  design. Citation precision checks the page, not whether the quote supports the claim.
-- **Questions about all candidates** get only two chunks per person. Four of them still miss some evidence, and the approach would
-  not scale to hundreds of resumes.
-- **Extraction loses detail**, such as project bullet points and award descriptions. Questions can still use the page text.
+- **Small, self-made test data.** Text PDFs score 1.000 partly because I generated them in clean layouts.
+- **Labels may lean towards the system.** The 5 scan/image labels began as model drafts; the AI assistant corrected them and I
+  checked them against the originals.
+- **Citation accuracy checks the page**, not whether the quote supports the claim.
+- **Questions about all candidates** get two chunks per person. Four still miss some evidence, and this would not scale to hundreds
+  of resumes.
+- **Unsupported details slip through.** One answer calls Daniel Le "he", although the resume states no gender.
 - **English only** has been tested.
 
 ## 7. Next steps
 
-1. Test on new questions and real-world layouts not used for tuning.
-2. For "which candidates" questions, ask about each candidate separately and keep only names backed by a quote. This targets
-   failures 1 and 2.
-3. Give the profile table its own source IDs, so the model no longer has to guess them. This targets failure 4 at its source.
-4. Repeat every experiment several times and report averages, and score whether each quote supports the answer.
+1. Test on new questions and real-world layouts not used for tuning, and average several runs.
+2. For "which candidates" questions, check each candidate separately and keep only names backed by a quote (failures 1 and 2).
+3. Give the profile table its own source IDs, so the model no longer guesses them (failure 4).
