@@ -49,6 +49,24 @@ def _name_tokens(name: str) -> list[str]:
     return [t for t in norm_text(name).split() if len(t) >= 2]
 
 
+def _id_in_question(rid: str, question: str) -> bool:
+    """Does the question refer to this resume by its ID (= file name)?
+
+    File names can be ordinary numbers or words ("8.pdf", "python.pdf"), and "8 years of experience" must not select
+    resume 8. Such IDs count only in "resume 8", "CVs 8 and 14" or "8.pdf". IDs with letters and a digit or
+    underscore ("Image_37") are distinctive enough on their own.
+    """
+    q, r = question.lower(), re.escape(rid.lower())
+    if re.search(r"[a-z]", rid.lower()) and re.search(r"[\d_]", rid):
+        if re.search(r"\d", rid):
+            r = r.replace("_", "[_ ]")          # "Image 37"
+        return bool(re.search(rf"(?<!\w){r}(?!\w)", q))
+    if re.search(rf"(?<!\w){r}\.(pdf|png|jpe?g)\b", q):
+        return True
+    earlier = r"(?:#?\d+\s*(?:,|&|and|or|vs\.?|with)\s*)*"      # "resumes 8, 25 and 14"
+    return bool(re.search(rf"\b(?:resumes?|cvs?|files?|(?:resume[_ ])?ids?)\s*:?\s*{earlier}[#'\"]?{r}(?!\w)", q))
+
+
 def mentioned_candidates(question: str, profiles: list[dict]) -> list[str]:
     q = f" {norm_text(question)} "
     found = []
@@ -58,7 +76,7 @@ def mentioned_candidates(question: str, profiles: list[dict]) -> list[str]:
         if not toks:
             continue
         full = " ".join(toks)
-        hit = f" {full} " in q or f" {p['resume_id'].lower()} " in q
+        hit = f" {full} " in q or _id_in_question(p["resume_id"], question)
         if not hit and len(toks) >= 2:
             # "Minh Anh" for "Nguyen Thi Minh Anh", or "John Smith" without middle name
             hit = f" {' '.join(toks[-2:])} " in q or f" {toks[0]} {toks[-1]} " in q
