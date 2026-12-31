@@ -30,9 +30,21 @@ the reported 27 is the best of three runs.
 
 **Data.** 24 resumes: 8 text PDFs generated from invented personas, and 16 scans or images from a public
 [Kaggle dataset](https://www.kaggle.com/datasets/hadikp/resume-data-pdf) (MIT licence).
-Extraction labels cover the 8 generated resumes and 5 scans/images. The 35 questions are 14 single-candidate, 10
+Extraction labels cover the 8 generated resumes, taken from their personas, and 5 scans/images, checked field by field against
+the original. Labels record what is printed, typos included (`labels/LABELING_GUIDE.md`). The 35 questions are 14 single-candidate, 10
 multi-candidate, 4 comparison and 7 unanswerable. I added the last 10 after the first version scored 25 of 25, which
 was too easy to reveal anything.
+
+**How each metric is computed**
+
+| Metric | Definition |
+|---|---|
+| Extraction P, R, F1 | Counts are summed over resumes. Name, email and phone must be equal after normalising case, accents and phone format; a wrong value counts as both a false positive and a false negative. List items are paired one to one by text similarity (0–100): skills ≥ 90, school ≥ 85, company ≥ 85 and job title ≥ 80, project and certificate names ≥ 80. |
+| Recall@K, MRR | A hit is a labelled resume page. Recall@K is the share of labelled pages among the first K pages found, averaged over questions. MRR averages 1 / rank of the first hit. Search covers all resumes, without using the names in the question. |
+| Evidence recall | Share of hand-marked evidence phrases that appear in the text sent to the model. |
+| Correct answers | An LLM judge (Gemini) compares each answer with the reference: every key fact must be there and nothing may contradict it. A refusal counts as wrong. |
+| Citation accuracy | Share of citations that point to a labelled resume page. |
+| Correct refusals | Share of unanswerable questions where the system returns `answerable: false`. |
 
 **Extraction**
 
@@ -43,11 +55,10 @@ was too easy to reveal anything.
 | education | 0.933 | 0.933 | 0.933 | | Image | 0.851 |
 | skills | 0.980 | 0.918 | 0.948 | | **All (micro)** | **0.965** |
 
-List items are matched one to one with fuzzy text matching. Job highlights, descriptions and locations are not scored.
+Job highlights, descriptions and locations are not scored.
 
 **Retrieval** (28 questions): Recall@1 0.667, @3 0.906, @5 0.937, @10 0.963; MRR 0.935. Many questions have several correct
-sources, so Recall@1 cannot reach 1. These scores only check the page. I therefore added **evidence recall**: the share of
-hand-marked evidence phrases that appear in the text sent to the model. It is 0.951.
+sources, so Recall@1 cannot reach 1. These scores only check the page, so I added **evidence recall**, which is 0.951.
 
 **Answers.** Correct 27/28, correct refusals 7/7, wrong refusals 0/28. All 52 citations point to a labelled source page.
 
@@ -66,7 +77,8 @@ sentences, where the label itself is debatable. I chose **answering over several
 - Of 47 citations written by the model, 6 did not match the chunk they named. The code then replaced 3 with a merely similar
   line and dropped 2, leaving one answer with no citation.
 
-Each change was tested alone against the same baseline.
+Each change was tested alone against the same baseline. `eval` reproduces any column when these environment variables are set:
+`PER_CANDIDATE_K` = 3 (baseline), 6 (A) or 100 (A2), and `CITATION_FIX` = `nearest_line` (baseline) or `relocate` (B).
 
 | | Baseline | A: 6 chunks per named candidate | A2: whole resume per named candidate | B: repair citations | **Final: A2 + B** |
 |---|---|---|---|---|---|
@@ -75,7 +87,7 @@ Each change was tested alone against the same baseline.
 | Correct refusals | 7/7 | 7/7 | 7/7 | 7/7 | **7/7** |
 | Evidence recall | 0.880 | 0.924 | 0.951 | 0.880 | **0.951** |
 | Answers citing a correct source | 26/27 | 28/28 | 28/28 | 27/27 | **28/28** |
-| Citations replaced or lost | 5/47 | – | 3/52 | 0/47 | **0/52** |
+| Citations replaced or lost | 5/47 | 3/50 | 3/52 | 0/47 | **0/52** |
 | Full evaluation cost (USD) | 0.1595 | 0.1607 | 0.1613 | 0.1595 | **0.1613** |
 | Model time per question | 2.14 s | 2.17 s | 2.37 s | 2.14 s | **2.37 s** |
 
@@ -87,7 +99,7 @@ Each change was tested alone against the same baseline.
   because they only check the page.
 
 **Does the gain hold up?** Metrics come from cached responses, so I repeated the questions on the final system with an empty
-cache:
+cache (`scripts/repeat_qa.py`; answers are saved in `experiments/repeat_1` and `repeat_2`):
 
 | Final system | Reported run | Repeat 1 | Repeat 2 |
 |---|---|---|---|
