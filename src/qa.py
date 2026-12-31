@@ -231,7 +231,7 @@ def run_ask(questions_path: Path, output_path: Path, index_dir: Path | None = No
             row = a if keep_debug else {k: v for k, v in a.items() if not k.startswith("_")}
             f.write(json.dumps(row, ensure_ascii=False) + "\n")
             print(f"[{i}/{len(qs)}] {q['id']} ({a['_debug']['route']}) answerable={a['answerable']} "
-                  f"cites={len(a['citations'])}: {a['answer'][:90]}")
+                  f"cites={len(a['citations'])}: {a['answer']}")
     failed = [a["id"] for a in answers if a["_debug"].get("error")]
     if failed:
         print(f"WARNING: {len(failed)} question(s) were answered with a refusal because the LLM call failed: {failed}. "
